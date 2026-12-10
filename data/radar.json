@@ -121,7 +121,6 @@
     "9cfe9975a1ad291752",
     "9de7c42e03b79f5c70",
     "9e58e33528339227f8",
-    "9e64691d287a8022c8",
     "a154ecc97320de8239",
     "a3022d3e68756ac11e",
     "a3f147b0562afe6d0f",
@@ -243,11 +242,12 @@
       "Crossref 分页上限 · near-field precoding",
       "Crossref 分页上限 · hybrid precoding",
       "Crossref 分页上限 · limited feedback",
-      "Crossref 分页上限 · wireless graph neural networks"
+      "Crossref 分页上限 · wireless graph neural networks",
+      "核验更正：1 篇车载声区论文属于声学 MIMO，已转至更正记录。"
      ]
     }
    ],
-   "archive": "2026-W50 研究周报\n首次入库 184 篇，版本或发表状态变化 0 篇。\n本周方法：GNN、Transformer、深度学习、深度展开、混合预编码、码本设计、线性预编码、迭代优化\n精读推荐\nModel-Driven Deep Learning with Rank-One Sensing for Efficient CSI Feedback\nLRP 利用多径信道低秩先验，在终端测量秩一分量，在基站组合这些分量以重建 CSI。DCRNetV2 再用门控空洞卷积分支补偿有限秩近似的误差。作者同时提供训练与评估代码及预训练权重。\n表 II 可直接对照模型容量、计算量与 NMSE；仓库同时提供权重和评估入口。\nhttps://arxiv.org/abs/2610.11558\nRethinking Deep Learning for FDD Massive MIMO: Interpretable Feedback and Precoding\n终端估计并量化带有物理意义的信道方向、幅度和相位。基站先从这些索引构造代理信道并计算 RZF，再由神经网络修正预编码器。两端网络可以分别训练。\n图 1 与表 I 可一起读，用于区分有限反馈下的速率收益和额外推理时间。\nhttps://arxiv.org/abs/2612.12631\nTask-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO\neCoPrec 将下行导频、终端量化反馈和基站的码本选择联合训练。终端上报有限比特，基站根据所有用户的反馈选择 Type I 或 Type II 预编码方向，并以多用户和速率衡量整条链路。\n先读第 IV-A 节。理解 PCSI-RZF 对终端 CSI 与基站预编码可行域的假设，才能解释图 2 的性能差距。\nhttps://arxiv.org/abs/2612.12550\nGenerative Deep Learning for CSI Feedback in Massive MIMO via Channel Distribution Prediction\nPAC 根据历史 CSI 预测下一帧离散表示的概率，并用预测概率对实测帧做熵编码。运动突然改变时，概率失配主要影响码长，重建精度仍由当前帧的量化决定。\n先读图 3 和第 III-B 节，可区分码长变化与 CSI 重建误差。\nhttps://arxiv.org/abs/2610.16796\nCodebook-Based Effective CSI Feedback for Precoding Design in MIMO Systems\n终端用预编码导频计算接收合并器，再将合并后的有效信道量化反馈。基站据此迭代更新预编码。该机制将接收端干扰抑制纳入反馈，沿用已有的波束域反馈结构。\n图 7 可帮助判定增加反馈精度与启用多小区协调的收益分别来自哪里。\nhttps://arxiv.org/abs/2609.27505\nInterpretability Analysis of End-to-End Learned CSI Feedback for Precoding-Oriented Massive MIMO\n作者追踪导频、反馈表示和预编码向量随反馈预算的变化。严格的反馈约束导致离散聚类；宽松预算下，表示逐渐保留角度信息，预编码也呈现更强的干扰抑制特性。\n表 II、III 给出了几何信道与网络尺寸，可用于解释第 V 节的表示图。\nhttps://arxiv.org/abs/2611.04927\nBaseline 更新\nModel-Driven Deep Learning with Rank-One Sensing for Efficient CSI Feedback — ISTA、FISTA、CsiNet、CRNet、DCRNet、TransNet 等。详见第 V-B 节。\nRethinking Deep Learning for FDD Massive MIMO: Interpretable Feedback and Precoding — 完美 CSIT 的 RZF、ASA-ST、熵编码方法、VQ-VAE、DNN-CE。\nTask-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO — PCSI-RZF（理想终端 CSI 与量化方向）、LF-RZF、LCE-ZF。\nDeep Learning-Based Tri-Hybrid Multi-User MIMO Precoding: The Blessing of EM-Reconfigurable Antennas — 摘要提及 ZERO-FORCING、ZF\nGenerative Deep Learning for CSI Feedback in Massive MIMO via Channel Distribution Prediction — 时序 LSTM 反馈、基于马尔可夫预测的差分反馈以及忽略历史的帧内压缩方法。\nBeamforming Design for Multi-user MIMO Near-Field ISAC Systems with Movable Antennas — 摘要提及 ZERO-FORCING、ZF\nCodebook-Based Effective CSI Feedback for Precoding Design in MIMO Systems — 传统 CSI-SC、CSI-IC 与对应有效信道方法 ECSI-SC、ECSI-IC。\nInterpretability Analysis of End-to-End Learned CSI Feedback for Precoding-Oriented Massive MIMO — 第 V-A 节包括完美 CSIT 的 ZF 对照。\nQuantized Transformers for Massive MIMO Precoding with Automatic Resolution Tuning — 摘要提及 WEIGHTED MINIMUM MEAN SQUARE ERROR\nDesign of an Energy-Efficient Hybrid Neural Network for Beamspace Channel Estimation in 5G Massive MIMO with Metallic Lens Antennas — 摘要提及 OMP\nBeyond the Pseudo-Inverse: GIM Precoding for Per-Antenna Power Minimisation in MU-MIMO — 摘要提及 MMSE、RZF、ZERO-FORCING、ZF\nTri-Hybrid Cell-Free Massive MIMO Systems — 摘要提及 WEIGHTED MINIMUM MEAN SQUARE ERROR\nChannel Estimation in MIMO Systems Aided by Microwave Linear Analog Computers (MiLACs) — 摘要提及 MMSE\nMobility- and Feedback-Aware Multi-Level Conflict-Triggered Hybrid Beamforming for Multi-User mmWave UAV Systems — 摘要提及 ZERO-FORCING\nLogit-Aware MIMO AirComp for Distributed Mixture-of-Experts LLM Inference over Wireless Edge Networks — 摘要提及 ZERO-FORCING\nBaseband-Efficient WMMSE Precoding: From a Signal Weighting Cost Perspective — 摘要提及 WEIGHTED MINIMUM MEAN SQUARE ERROR、WMMSE\nAdaptive Transformer-Based Channel Estimation and Interference Mitigation for Reliable 6G Massive Mimo Wireless Communication — 摘要提及 MMSE\nMutual-Coupling-Aware Joint Precoding and Antenna Positioning for Movable-Antenna MU-MIMO Systems — 摘要提及 WEIGHTED MINIMUM MEAN SQUARE ERROR、WMMSE\nJoint Antenna Selection and Digital Beamforming for Near-Field XL-MIMO: Visibility-Region-Guided Optimization and Graph Neural Networks — 摘要提及 WEIGHTED MINIMUM MEAN-SQUARE ERROR、WMMSE\nJoint Antenna Selection and Codebook Design for Movable Antenna Arrays — 摘要提及 ZERO-FORCING\nTri-Hybrid SWIPT with Reconfigurable Parasitic Antennas — 摘要提及 ZERO-FORCING\nScenario-Adaptive Power Allocation for Channel-Charting-Based Secure Cell-Free MIMO — 摘要提及 ZERO-FORCING\nJoint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN — 摘要提及 RZF、ZERO-FORCING\nEnormous Fluid Antenna Systems (E-FAS): Channel Estimation — 摘要提及 MMSE、ZERO-FORCING、ZF\nEnormous Fluid Antenna Systems (E-FAS) for Multiuser MIMO: Channel Modeling and Analysis — 摘要提及 ZERO-FORCING、ZF\nSparse Rotatable Arrays (SRAs) for Cell-Free MIMO: Network-Wide Design of Antenna Activation and Panel Orientation — 摘要提及 WEIGHTED MINIMUM MEAN-SQUARE ERROR、WMMSE、ZERO-FORCING、ZF\nSemantic CSI Feedback for Beam Selection: When Task-Aware Embeddings from Sparse Pilots Outperform Full-Bandwidth Reconstruction — 摘要提及 CSINET\nFeeding Back Only What the Orbit Cannot Predict: Ephemeris-Aided Learned CSI Feedback for LEO Satellite Downlinks — 摘要提及 WEIGHTED MINIMUM MEAN-SQUARE ERROR、WMMSE"
+   "archive": "2026-W50 研究周报\n首次入库 183 篇，版本或发表状态变化 0 篇。\n本周方法：GNN、Transformer、深度学习、深度展开、混合预编码、码本设计、线性预编码、迭代优化\n精读推荐\nModel-Driven Deep Learning with Rank-One Sensing for Efficient CSI Feedback\nLRP 利用多径信道低秩先验，在终端测量秩一分量，在基站组合这些分量以重建 CSI。DCRNetV2 再用门控空洞卷积分支补偿有限秩近似的误差。作者同时提供训练与评估代码及预训练权重。\n表 II 可直接对照模型容量、计算量与 NMSE；仓库同时提供权重和评估入口。\nhttps://arxiv.org/abs/2610.11558\nRethinking Deep Learning for FDD Massive MIMO: Interpretable Feedback and Precoding\n终端估计并量化带有物理意义的信道方向、幅度和相位。基站先从这些索引构造代理信道并计算 RZF，再由神经网络修正预编码器。两端网络可以分别训练。\n图 1 与表 I 可一起读，用于区分有限反馈下的速率收益和额外推理时间。\nhttps://arxiv.org/abs/2612.12631\nTask-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO\neCoPrec 将下行导频、终端量化反馈和基站的码本选择联合训练。终端上报有限比特，基站根据所有用户的反馈选择 Type I 或 Type II 预编码方向，并以多用户和速率衡量整条链路。\n先读第 IV-A 节。理解 PCSI-RZF 对终端 CSI 与基站预编码可行域的假设，才能解释图 2 的性能差距。\nhttps://arxiv.org/abs/2612.12550\nGenerative Deep Learning for CSI Feedback in Massive MIMO via Channel Distribution Prediction\nPAC 根据历史 CSI 预测下一帧离散表示的概率，并用预测概率对实测帧做熵编码。运动突然改变时，概率失配主要影响码长，重建精度仍由当前帧的量化决定。\n先读图 3 和第 III-B 节，可区分码长变化与 CSI 重建误差。\nhttps://arxiv.org/abs/2610.16796\nCodebook-Based Effective CSI Feedback for Precoding Design in MIMO Systems\n终端用预编码导频计算接收合并器，再将合并后的有效信道量化反馈。基站据此迭代更新预编码。该机制将接收端干扰抑制纳入反馈，沿用已有的波束域反馈结构。\n图 7 可帮助判定增加反馈精度与启用多小区协调的收益分别来自哪里。\nhttps://arxiv.org/abs/2609.27505\nInterpretability Analysis of End-to-End Learned CSI Feedback for Precoding-Oriented Massive MIMO\n作者追踪导频、反馈表示和预编码向量随反馈预算的变化。严格的反馈约束导致离散聚类；宽松预算下，表示逐渐保留角度信息，预编码也呈现更强的干扰抑制特性。\n表 II、III 给出了几何信道与网络尺寸，可用于解释第 V 节的表示图。\nhttps://arxiv.org/abs/2611.04927\nBaseline 更新\nModel-Driven Deep Learning with Rank-One Sensing for Efficient CSI Feedback — ISTA、FISTA、CsiNet、CRNet、DCRNet、TransNet 等。详见第 V-B 节。\nRethinking Deep Learning for FDD Massive MIMO: Interpretable Feedback and Precoding — 完美 CSIT 的 RZF、ASA-ST、熵编码方法、VQ-VAE、DNN-CE。\nTask-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO — PCSI-RZF（理想终端 CSI 与量化方向）、LF-RZF、LCE-ZF。\nDeep Learning-Based Tri-Hybrid Multi-User MIMO Precoding: The Blessing of EM-Reconfigurable Antennas — 摘要提及 ZERO-FORCING、ZF\nGenerative Deep Learning for CSI Feedback in Massive MIMO via Channel Distribution Prediction — 时序 LSTM 反馈、基于马尔可夫预测的差分反馈以及忽略历史的帧内压缩方法。\nBeamforming Design for Multi-user MIMO Near-Field ISAC Systems with Movable Antennas — 摘要提及 ZERO-FORCING、ZF\nCodebook-Based Effective CSI Feedback for Precoding Design in MIMO Systems — 传统 CSI-SC、CSI-IC 与对应有效信道方法 ECSI-SC、ECSI-IC。\nInterpretability Analysis of End-to-End Learned CSI Feedback for Precoding-Oriented Massive MIMO — 第 V-A 节包括完美 CSIT 的 ZF 对照。\nQuantized Transformers for Massive MIMO Precoding with Automatic Resolution Tuning — 摘要提及 WEIGHTED MINIMUM MEAN SQUARE ERROR\nDesign of an Energy-Efficient Hybrid Neural Network for Beamspace Channel Estimation in 5G Massive MIMO with Metallic Lens Antennas — 摘要提及 OMP\nBeyond the Pseudo-Inverse: GIM Precoding for Per-Antenna Power Minimisation in MU-MIMO — 摘要提及 MMSE、RZF、ZERO-FORCING、ZF\nTri-Hybrid Cell-Free Massive MIMO Systems — 摘要提及 WEIGHTED MINIMUM MEAN SQUARE ERROR\nChannel Estimation in MIMO Systems Aided by Microwave Linear Analog Computers (MiLACs) — 摘要提及 MMSE\nMobility- and Feedback-Aware Multi-Level Conflict-Triggered Hybrid Beamforming for Multi-User mmWave UAV Systems — 摘要提及 ZERO-FORCING\nLogit-Aware MIMO AirComp for Distributed Mixture-of-Experts LLM Inference over Wireless Edge Networks — 摘要提及 ZERO-FORCING\nBaseband-Efficient WMMSE Precoding: From a Signal Weighting Cost Perspective — 摘要提及 WEIGHTED MINIMUM MEAN SQUARE ERROR、WMMSE\nAdaptive Transformer-Based Channel Estimation and Interference Mitigation for Reliable 6G Massive Mimo Wireless Communication — 摘要提及 MMSE\nMutual-Coupling-Aware Joint Precoding and Antenna Positioning for Movable-Antenna MU-MIMO Systems — 摘要提及 WEIGHTED MINIMUM MEAN SQUARE ERROR、WMMSE\nJoint Antenna Selection and Digital Beamforming for Near-Field XL-MIMO: Visibility-Region-Guided Optimization and Graph Neural Networks — 摘要提及 WEIGHTED MINIMUM MEAN-SQUARE ERROR、WMMSE\nJoint Antenna Selection and Codebook Design for Movable Antenna Arrays — 摘要提及 ZERO-FORCING\nTri-Hybrid SWIPT with Reconfigurable Parasitic Antennas — 摘要提及 ZERO-FORCING\nScenario-Adaptive Power Allocation for Channel-Charting-Based Secure Cell-Free MIMO — 摘要提及 ZERO-FORCING\nJoint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN — 摘要提及 RZF、ZERO-FORCING\nEnormous Fluid Antenna Systems (E-FAS): Channel Estimation — 摘要提及 MMSE、ZERO-FORCING、ZF\nEnormous Fluid Antenna Systems (E-FAS) for Multiuser MIMO: Channel Modeling and Analysis — 摘要提及 ZERO-FORCING、ZF\nSparse Rotatable Arrays (SRAs) for Cell-Free MIMO: Network-Wide Design of Antenna Activation and Panel Orientation — 摘要提及 WEIGHTED MINIMUM MEAN-SQUARE ERROR、WMMSE、ZERO-FORCING、ZF\nSemantic CSI Feedback for Beam Selection: When Task-Aware Embeddings from Sparse Pilots Outperform Full-Bandwidth Reconstruction — 摘要提及 CSINET\nFeeding Back Only What the Orbit Cannot Predict: Ephemeris-Aided Learned CSI Feedback for LEO Satellite Downlinks — 摘要提及 WEIGHTED MINIMUM MEAN-SQUARE ERROR、WMMSE"
   }
  ],
  "schema": 1,
@@ -404,9 +404,9 @@
    "updated_date": null,
    "id": "0274e77af97a0bf072",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "优化和业绩评估微米波大规模MOIMMO的RIS-一体化混合",
-   "translation": "离线机器翻译 · 原文待核对",
-   "summary_zh": "向第六代(6G)无线系统的演变需要极高的数据率、大规模设备连通性、非常低的潜伏度以及能源效率的提高。基于光谱效率、能效和硬件复杂性的绩效评估表明,由RIS协助的混合结构在覆盖面、可实现率和电力利用方面有显著改进。",
+   "title_zh": "RIS 辅助毫米波大规模 MIMO 混合预编码的优化与性能评估",
+   "translation": "依据来源题录或摘要整理",
+   "summary_zh": "该文分析 RIS 反射相位与混合模拟–数字预编码的联合设计，并从频谱效率、能效及硬件复杂度评估毫米波大规模 MIMO 架构。",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -632,8 +632,8 @@
    "updated_date": null,
    "id": "048943b9060c9dd3c8",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "6G MIMO-OFDM系统电力分配预测",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向 6G MIMO-OFDM 功率分配的功率域 CSI 预测",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -696,7 +696,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及csi prediction。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向 6G MIMO-OFDM 功率分配的功率域 CSI 预测”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -851,9 +851,9 @@
    "updated_date": null,
    "id": "0579c95e2f920fec85",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "6G无细胞大规模海事组织网络中基于AGTN的安全和高效资源管理智能框架",
-   "translation": "离线机器翻译 · 原文待核对",
-   "summary_zh": "智能装置和诸如“万物互联网”(IoE)等智能装置和应用的爆炸性增长,正促使人们日益需要高数据率、可靠的连通性、低潜伏率和大规模机器式通信(MMTC),以测试现有5G系统的能力。拟议的框架将重新配置的智能表面(RIS)协助的动态亚太集群化机制与 \" 注意面图变形器网络 \" (AGTN)相结合,作为AI驱动的无线电资源管理引擎,用于智能AP-UE协会、联合波束管理和适应调控。结果显示,拟议的6G 5G巨型MIMO大规模通信框架具有高能力和低潜伏的潜力。",
+   "title_zh": "面向 6G 无蜂窝大规模 MIMO 网络安全高效资源管理的 AGTN 框架",
+   "translation": "依据来源题录或摘要整理",
+   "summary_zh": "作者将 RIS 辅助的接入点动态聚类与注意力图 Transformer 结合，用于接入点关联、波束管理和自适应调制，并在密集终端场景中考虑随机接入冲突。",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -1077,8 +1077,8 @@
    "updated_date": null,
    "id": "06a13a117db38bbf91",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "MIMO-OFDDM ISAC 与统计线索",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "统计杂波条件下 MIMO-OFDM 通感一体化的有限相干处理间隔检测器输出预编码",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -1141,7 +1141,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及precoding。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“统计杂波条件下 MIMO-OFDM 通感一体化的有限相干处理间隔检测器输出预编码”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -1183,9 +1183,9 @@
    "updated_date": null,
    "id": "06abeb763dc7af6837",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "可靠6G大规模无线Mimo无线通信以适应性变压器为基础的通道估计和干涉减少",
-   "translation": "离线机器翻译 · 原文待核对",
-   "summary_zh": "为了提供可靠的第六代(6G)大规模多投入多产出(MIMO)链接,需要准确估计CSI,但大量试点估算受到噪音、短试验序列和不同时间的细胞间干扰的阻碍。这些结果表明,适应性、基于关注的估算,加上共同意识的结合,是可靠的6G大型MIMO联系的可行办法。",
+   "title_zh": "基于自适应 Transformer 的 6G 大规模 MIMO 信道估计与干扰抑制",
+   "translation": "依据来源题录或摘要整理",
+   "summary_zh": "该方法将每个用户的最小二乘信道估计映射至波束域，以干扰统计量调节 Transformer 注意力，再将细化的 CSI 用于干扰感知 MMSE 合并。",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -2669,8 +2669,8 @@
    "updated_date": null,
    "id": "1547d64e261868fd72",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "GAN CSI反馈动态自我优化机制",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "基于 GAN 的 CSI 反馈动态自优化机制",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -2733,7 +2733,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及csi feedback。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“基于 GAN 的 CSI 反馈动态自优化机制”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -3147,8 +3147,8 @@
    "updated_date": null,
    "id": "176af133e0456b14e8",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "利用混合愿景变异器和合成图像实现米米莫级本地化",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "结合混合视觉 Transformer 与合成图像的毫米级 MIMO 定位",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -3213,7 +3213,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及transformers。题录或摘要提及的方法包括Transformer。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“结合混合视觉 Transformer 与合成图像的毫米级 MIMO 定位”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -4489,8 +4489,8 @@
    "updated_date": null,
    "id": "26d6adb48f8a7e4739",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "近战时XL-MIMO隐形通信的波数-域域动态混合编码预码",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向近场 XL-MIMO 隐蔽通信的波数域动态混合预编码",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -4555,7 +4555,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及precoding。题录或摘要提及的方法包括混合预编码。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向近场 XL-MIMO 隐蔽通信的波数域动态混合预编码”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -4948,8 +4948,8 @@
    "updated_date": null,
    "id": "297ebd51677ba748e0",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "海事组织无细胞无大规模移动式移动式无线电台通信系统在前线预编码前的压缩和量化计划",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "无线电条带式无蜂窝大规模 MIMO 系统的预编码、前传压缩与量化方案",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -5012,7 +5012,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及precoding。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“无线电条带式无蜂窝大规模 MIMO 系统的预编码、前传压缩与量化方案”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -6165,9 +6165,9 @@
    "updated_date": null,
    "id": "3466b22ddac8b79147",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "使用CSI指纹和异常探测来安全大规模海事组织网络的深学习辅助物理层认证框架",
-   "translation": "离线机器翻译 · 原文待核对",
-   "summary_zh": "虽然大规模多投入多产出网络(Massive MIMO)提供有效使用频谱和能源的机会,但它们容易被欺骗、冒名顶替和未经授权进入。这项研究建议进行深入学习辅助物理层认证(PLA),利用CSI指纹,发现异常点,以加强大规模MIMO网络的认证。结果显示,CSI指纹、深层学习和异常点探测合在一起,为大规模MIMO认证提供了有效的安全方法。",
+   "title_zh": "结合 CSI 指纹和异常检测的大规模 MIMO 深度学习辅助物理层认证",
+   "translation": "依据来源题录或摘要整理",
+   "summary_zh": "该文从上行 CSI 幅度和相位提取用户指纹，结合深度表征与异常检测进行物理层认证，并以误接受率和误拒绝率等指标评估。",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -9117,8 +9117,8 @@
    "updated_date": null,
    "id": "6327cd7a6be72a0d54",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "TCN-KalmanNet 低地轨道卫星大规模MIMO系统频道预测",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向低轨卫星大规模 MIMO 信道预测的 TCN-KalmanNet",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -9181,7 +9181,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及channel prediction。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向低轨卫星大规模 MIMO 信道预测的 TCN-KalmanNet”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -9336,8 +9336,8 @@
    "updated_date": null,
    "id": "680c983e26888fd4f9",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "多普勒有条件的注意,对高流动性大规模MIMIM MO 海峡预测提供适应性支持",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向高速移动大规模 MIMO 信道预测的多普勒条件注意力与自适应支持集",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -9400,7 +9400,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及channel prediction。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向高速移动大规模 MIMO 信道预测的多普勒条件注意力与自适应支持集”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -9997,8 +9997,8 @@
    "updated_date": null,
    "id": "72be2a2584c19c3951",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "CeTran - 变压器辅助联合频道估计和 CSI 以毫米Wave 大规模MOIMM 提供的反馈",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "CeTran：Transformer 辅助的毫米波大规模 MIMO 联合信道估计与 CSI 反馈",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -10064,7 +10064,7 @@
    "relevance": 30,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及csi feedback、transformer。题录或摘要提及的方法包括Transformer。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“CeTran：Transformer 辅助的毫米波大规模 MIMO 联合信道估计与 CSI 反馈”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -10440,8 +10440,8 @@
    "updated_date": null,
    "id": "7d34972c217c10c402",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "多用户全传多国海事组织域代码",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "多用户全息 MIMO 的低复杂度波数域预编码",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -10504,7 +10504,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及precoding。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“多用户全息 MIMO 的低复杂度波数域预编码”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -10771,8 +10771,8 @@
    "updated_date": null,
    "id": "820e2d6c735541a131",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "CSI预测:准确性、预测成本和下链接性能",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "神经网络与传统 CSI 预测：准确性、预测成本及下行性能",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -10835,7 +10835,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及csi prediction。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“神经网络与传统 CSI 预测：准确性、预测成本及下行性能”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -11101,8 +11101,8 @@
    "updated_date": null,
    "id": "845d8a1ec0f0be36a3",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "优化由MIMO雷达和通信组成的由ISAC带动的多个ISAC用户终端传输预编码预编码的优化",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "多用户 MIMO 雷达通信一体化系统的发射预编码优化",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -11165,7 +11165,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及precoding。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“多用户 MIMO 雷达通信一体化系统的发射预编码优化”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -11553,8 +11553,8 @@
    "updated_date": null,
    "id": "86571a6c042b25a5d3",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "通向可普遍实现的大规模大型海事组织海峡预测:一种以学习为基础的元方法",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向泛化的大规模 MIMO 信道预测：一种元学习方法",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -11617,7 +11617,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及channel prediction。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向泛化的大规模 MIMO 信道预测：一种元学习方法”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -12443,8 +12443,8 @@
    "updated_date": null,
    "id": "912c3730ae8b0d15d1",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "CSI-Diff:无线频道预测背景创造基础模型",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "CSI-Diff：面向无线信道预测的上下文生成式基础模型",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -12508,7 +12508,7 @@
    "relevance": 30,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及channel prediction、foundation model for wireless。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“CSI-Diff：面向无线信道预测的上下文生成式基础模型”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -12664,8 +12664,8 @@
    "updated_date": null,
    "id": "976b932311087cd0ed",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "多Rate CSI反馈的深层学习、基于学习的等级框架",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向多速率 CSI 反馈的深度学习分层框架",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -12731,7 +12731,7 @@
    "relevance": 30,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及csi feedback、deep learning。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向多速率 CSI 反馈的深度学习分层框架”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -12773,8 +12773,8 @@
    "updated_date": null,
    "id": "98dec3aa0ac8bf3a7a",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "MIMO-OFDM系统的深层学习和古典频道估计",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "MIMO-OFDM 系统的深度学习与传统信道估计",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -12839,7 +12839,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及deep learning。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“MIMO-OFDM 系统的深度学习与传统信道估计”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -13427,116 +13427,6 @@
    ]
   },
   {
-   "title": "Perceptually Weighted Minimum Mean Square Error Precoding for Acoustic Multi-User MIMO in Vehicular Personal Sound Zones",
-   "authors": [
-    "Huihui Wei",
-    "Dengke Deng",
-    "Pengcheng Luo",
-    "Weiyu You",
-    "Xiaojuan Zhang",
-    "Genke Yang"
-   ],
-   "institutions": [],
-   "doi": "10.21437/interspeech.2026-1191",
-   "abstract": "",
-   "venue": "Interspeech 2026",
-   "first_date": "2026-09-27",
-   "published_date": "2026-09-27",
-   "indexed_date": "2026-12-01",
-   "status": "正式发表",
-   "url": "https://doi.org/10.21437/interspeech.2026-1191",
-   "sources": [
-    "https://api.crossref.org/works/10.21437/interspeech.2026-1191",
-    "https://doi.org/10.21437/interspeech.2026-1191"
-   ],
-   "keywords": [],
-   "pdf": null,
-   "code": null,
-   "dataset": null,
-   "weights": null,
-   "arxiv_id": null,
-   "updated_date": null,
-   "id": "9e64691d287a8022c8",
-   "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "车辆个人音响区声频多用户MIMO声频记录器的加权最低平均平均率错误预码",
-   "translation": "离线机器翻译 · 原文待核对",
-   "analysis": {
-    "problem": "待核实（未核对原文）",
-    "innovation": "待核实（未核对原文）",
-    "method": "待核实（未核对原文）",
-    "io": "待核实（未核对原文）",
-    "experiments": "待核实（未核对原文）",
-    "baselines": "待核实（未核对原文）",
-    "results": "待核实（未核对原文）",
-    "complexity": "待核实（未核对原文）",
-    "limitations": "待核实（未核对原文）",
-    "connection": "与跟踪方向 MIMO Precoding 对应。",
-    "reading": "可用于检查本文的系统假设与实验基线。",
-    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
-   },
-   "scores": [
-    {
-     "name": "方向相关性",
-     "max": 35,
-     "value": 27,
-     "reason": "研究任务命中 precoding"
-    },
-    {
-     "name": "方法创新性",
-     "max": 20,
-     "value": 0,
-     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
-    },
-    {
-     "name": "实验证据",
-     "max": 15,
-     "value": 0,
-     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
-    },
-    {
-     "name": "期刊会议",
-     "max": 10,
-     "value": 5,
-     "reason": "Interspeech 2026"
-    },
-    {
-     "name": "代码与数据",
-     "max": 10,
-     "value": 0,
-     "reason": "作者代码 False；数据 False；权重 False"
-    },
-    {
-     "name": "复现可行性",
-     "max": 10,
-     "value": 0,
-     "reason": "依据可访问研究材料与已记录的运行环境"
-    }
-   ],
-   "score": 32,
-   "grade": "C",
-   "tags": [
-    "MIMO Precoding"
-   ],
-   "methods": [],
-   "baseline_mentions": [],
-   "relevance": 27,
-   "priority": "待核实",
-   "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及precoding。具体结论请对照英文原文。",
-   "repro": {
-    "environment": "待核实",
-    "framework": "待核实",
-    "hardware": "待核实",
-    "difficulty": "待核实",
-    "apple": "待核实"
-   },
-   "identity_keys": [
-    "doi:10.21437/interspeech.2026-1191",
-    "title:perceptuallyweightedminimummeansquareerrorprecodingforacousticmultiusermimoinvehicularpersonalsoundzones:deng",
-    "title:perceptuallyweightedminimummeansquareerrorprecodingforacousticmultiusermimoinvehicularpersonalsoundzones:wei"
-   ]
-  },
-  {
    "title": "On the Impact of Patch Size on ViT-Based Channel Prediction in MIMO-OFDM Systems",
    "authors": [
     "Sungyoung Ha",
@@ -13567,8 +13457,8 @@
    "updated_date": null,
    "id": "a154ecc97320de8239",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "补丁规模对MOIMO-OFDM系统VT基频道预测的影响",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "输入分块大小对 MIMO-OFDM 系统 ViT 信道预测的影响",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -13631,7 +13521,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及channel prediction。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“输入分块大小对 MIMO-OFDM 系统 ViT 信道预测的影响”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -14686,9 +14576,9 @@
    "updated_date": null,
    "id": "b9b9e2947b65a22b46",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "结构、设计方法和部署限制",
-   "translation": "离线机器翻译 · 原文待核对",
-   "summary_zh": "混合波形(HBF)保留阵列增益,在毫米波(mmWave)大规模多投入多产出(MIMO)系统中减少射频链(RF)。这项调查审查了编码前近似值如何影响输送量和连接可靠性,并查明了俄罗斯联邦资源分配、CSI更新和梁管理之间的联合设计问题。",
+   "title_zh": "毫米波大规模 MIMO 混合波束成形：架构、设计方法与部署约束",
+   "translation": "依据来源题录或摘要整理",
+   "summary_zh": "这篇综述比较多种混合波束成形硬件架构与预编码方法，讨论 CSI 获取、更新耗时、射频实现和波束维护怎样影响实际吞吐与可靠性。",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -15246,8 +15136,8 @@
    "updated_date": null,
    "id": "bf704b172de759bcf4",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "跨银行CSI重建基金会模式",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向跨频段 CSI 重建的基础模型",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -15310,7 +15200,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及csi reconstruction。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向跨频段 CSI 重建的基础模型”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -16244,8 +16134,8 @@
    "updated_date": null,
    "id": "cb19c5ebb2345641ae",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "工业性Iot技术的深学习-优化再配置多材料THz MIMMO天线",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向工业物联网的深度学习优化可重构多材料太赫兹 MIMO 天线",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -16310,7 +16200,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及deep learning。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向工业物联网的深度学习优化可重构多材料太赫兹 MIMO 天线”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -16577,8 +16467,8 @@
    "updated_date": null,
    "id": "cf45b8bb34e3d8cfed",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "在ARIS援助的THz大规模MIMO中,以深学习为基础的RSMA,使最有害的用户比率最大化",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "ARIS 辅助太赫兹大规模 MIMO 中基于深度学习的 RSMA 最差用户速率最大化",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -16643,7 +16533,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及deep learning。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“ARIS 辅助太赫兹大规模 MIMO 中基于深度学习的 RSMA 最差用户速率最大化”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -17268,8 +17158,8 @@
    "updated_date": null,
    "id": "d5da63d0221c34c66a",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "优化深海神经网络结构,以探测MIMMO:极端信息轨迹方法",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "优化 MIMO 检测的深度神经网络架构：极端信息轨迹方法",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -17334,7 +17224,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及neural network。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“优化 MIMO 检测的深度神经网络架构：极端信息轨迹方法”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -17489,8 +17379,8 @@
    "updated_date": null,
    "id": "d73c15116f828cea2a",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "MIMO 使用机器学习和深深学习算术的微晶补丁天线",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "采用机器学习与深度学习算法的 MIMO 微带贴片天线",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -17555,7 +17445,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及deep learning。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“采用机器学习与深度学习算法的 MIMO 微带贴片天线”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -17601,8 +17491,8 @@
    "updated_date": null,
    "id": "d9615d22adf329c564",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "DL-基于DL的CSI 无线FA-MIMO系统的反馈",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向无线 FA-MIMO 系统的深度学习 CSI 反馈",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -17665,7 +17555,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及csi feedback。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向无线 FA-MIMO 系统的深度学习 CSI 反馈”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -17719,9 +17609,9 @@
    "updated_date": null,
    "id": "da8c37b84eabd458ce",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "DL - 强化的近战现场LIS延迟和主要通道估计",
-   "translation": "离线机器翻译 · 原文待核对",
-   "summary_zh": "本文件建议对近场大型智能表面采用深学习(DL)频道估算方法,将编码单载器与频域均分传输连接起来。更具体地说,拟议的频道估计方法实现了Bit错误率降低11.6至40.6%(T=4用户)和18.6至57.1%,T=2用户降低18.6到57.1%,在这两种情况下,均匀平均平方差(NMSE)收益均超过4dB。",
+   "title_zh": "近场 LIS 上行单载波频域均衡的深度学习增强时延域信道估计",
+   "translation": "依据来源题录或摘要整理",
+   "summary_zh": "作者对近场 LIS 上行的最小二乘有效信道估计做时延域变换，以神经网络学习各抽头增益，再回到频域进行均衡。",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -18055,8 +17945,8 @@
    "updated_date": null,
    "id": "e1b0a117dad9f20eac",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "捍卫捍卫民主阵线大规模MIMO系统强有力的CSI反馈分解传播框架",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "面向 FDD 大规模 MIMO 鲁棒 CSI 反馈的解耦扩散框架",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -18119,7 +18009,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及csi feedback。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“面向 FDD 大规模 MIMO 鲁棒 CSI 反馈的解耦扩散框架”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -18503,8 +18393,8 @@
    "updated_date": null,
    "id": "e585cf7b31ea0ac136",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "MIMO-OTFS系统中使用三 - 斯基 革命神经网络和双向LSTM",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "采用三重跳连卷积网络与双向 LSTM 的 MIMO-OTFS 时空射频指纹识别",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -18569,7 +18459,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及neural network。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“采用三重跳连卷积网络与双向 LSTM 的 MIMO-OTFS 时空射频指纹识别”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -19419,8 +19309,8 @@
    "updated_date": null,
    "id": "eed8ecf432df829e98",
    "added_at": "2026-12-10T18:48:27.356327+08:00",
-   "title_zh": "DSC-SFA-BLSTM:在MOIMO-OFDM模型中试点优化频道估计和信号探测的混合深层学习框架",
-   "translation": "离线机器翻译 · 原文待核对",
+   "title_zh": "DSC-SFA-BiLSTM：面向 MIMO-OFDM 导频优化信道估计与信号检测的混合深度学习框架",
+   "translation": "依据来源题录或摘要整理",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -19485,7 +19375,7 @@
    "relevance": 27,
    "priority": "待核实",
    "basis": "仅题录，缺少摘要",
-   "summary_zh": "该工作涉及deep learning。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "summary_zh": "题录显示，该工作研究“DSC-SFA-BiLSTM：面向 MIMO-OFDM 导频优化信道估计与信号检测的混合深度学习框架”。来源未提供摘要，具体方法、实验设置与结论待核实。",
    "repro": {
     "environment": "待核实",
     "framework": "待核实",
@@ -20959,5 +20849,120 @@
   }
  ],
  "last_update": "2026-12-10T18:48:27.356327+08:00",
- "last_scan": "2026-12-10T18:48:27.356327+08:00"
+ "last_scan": "2026-12-10T18:48:27.356327+08:00",
+ "withdrawn": [
+  {
+   "record": {
+    "title": "Perceptually Weighted Minimum Mean Square Error Precoding for Acoustic Multi-User MIMO in Vehicular Personal Sound Zones",
+    "authors": [
+     "Huihui Wei",
+     "Dengke Deng",
+     "Pengcheng Luo",
+     "Weiyu You",
+     "Xiaojuan Zhang",
+     "Genke Yang"
+    ],
+    "institutions": [],
+    "doi": "10.21437/interspeech.2026-1191",
+    "abstract": "",
+    "venue": "Interspeech 2026",
+    "first_date": "2026-09-27",
+    "published_date": "2026-09-27",
+    "indexed_date": "2026-12-01",
+    "status": "正式发表",
+    "url": "https://doi.org/10.21437/interspeech.2026-1191",
+    "sources": [
+     "https://api.crossref.org/works/10.21437/interspeech.2026-1191",
+     "https://doi.org/10.21437/interspeech.2026-1191"
+    ],
+    "keywords": [],
+    "pdf": null,
+    "code": null,
+    "dataset": null,
+    "weights": null,
+    "arxiv_id": null,
+    "updated_date": null,
+    "id": "9e64691d287a8022c8",
+    "added_at": "2026-12-10T18:48:27.356327+08:00",
+    "title_zh": "面向车载个人声区的多用户声学 MIMO 感知加权 MMSE 预编码",
+    "translation": "依据来源题录或摘要整理",
+    "analysis": {
+     "problem": "待核实（未核对原文）",
+     "innovation": "待核实（未核对原文）",
+     "method": "待核实（未核对原文）",
+     "io": "待核实（未核对原文）",
+     "experiments": "待核实（未核对原文）",
+     "baselines": "待核实（未核对原文）",
+     "results": "待核实（未核对原文）",
+     "complexity": "待核实（未核对原文）",
+     "limitations": "待核实（未核对原文）",
+     "connection": "与跟踪方向 MIMO Precoding 对应。",
+     "reading": "可用于检查本文的系统假设与实验基线。",
+     "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+    },
+    "scores": [
+     {
+      "name": "方向相关性",
+      "max": 35,
+      "value": 27,
+      "reason": "研究任务命中 precoding"
+     },
+     {
+      "name": "方法创新性",
+      "max": 20,
+      "value": 0,
+      "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+     },
+     {
+      "name": "实验证据",
+      "max": 15,
+      "value": 0,
+      "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+     },
+     {
+      "name": "期刊会议",
+      "max": 10,
+      "value": 5,
+      "reason": "Interspeech 2026"
+     },
+     {
+      "name": "代码与数据",
+      "max": 10,
+      "value": 0,
+      "reason": "作者代码 False；数据 False；权重 False"
+     },
+     {
+      "name": "复现可行性",
+      "max": 10,
+      "value": 0,
+      "reason": "依据可访问研究材料与已记录的运行环境"
+     }
+    ],
+    "score": 32,
+    "grade": "C",
+    "tags": [
+     "MIMO Precoding"
+    ],
+    "methods": [],
+    "baseline_mentions": [],
+    "relevance": 27,
+    "priority": "待核实",
+    "basis": "仅题录，缺少摘要",
+    "summary_zh": "题录显示，该工作研究“面向车载个人声区的多用户声学 MIMO 感知加权 MMSE 预编码”。来源未提供摘要，具体方法、实验设置与结论待核实。",
+    "repro": {
+     "environment": "待核实",
+     "framework": "待核实",
+     "hardware": "待核实",
+     "difficulty": "待核实",
+     "apple": "待核实"
+    },
+    "identity_keys": [
+     "doi:10.21437/interspeech.2026-1191",
+     "title:perceptuallyweightedminimummeansquareerrorprecodingforacousticmultiusermimoinvehicularpersonalsoundzones:deng",
+     "title:perceptuallyweightedminimummeansquareerrorprecodingforacousticmultiusermimoinvehicularpersonalsoundzones:wei"
+    ]
+   },
+   "reason": "车载个人声区的声学 MIMO，传输介质不属于无线通信。"
+  }
+ ]
 }

@@ -80,7 +80,7 @@ def classify(row):
     abstract = row.get("abstract", "").lower()
     context = title + " " + abstract
     if re.search(
-        r"stock price|handgun|weapon detection|gait[- ]based|person identification|human activity recognition|through.wall|radar target recognition",
+        r"acoustic.{0,50}mimo|personal sound zones|stock price|handgun|weapon detection|gait[- ]based|person identification|human activity recognition|through.wall|radar target recognition",
         title,
     ):
         return [], []

@@ -63,6 +63,9 @@ def combine(a, b):
             and b.get("curated")
         ):
             out[k] = v
+    if b.get("translation") == "依据来源题录或摘要整理" and not a.get("curated"):
+        for field in ("title_zh", "summary_zh", "translation"):
+            out[field] = b[field]
     for k in ["sources", "institutions", "keywords"]:
         out[k] = list(dict.fromkeys((a.get(k) or []) + (b.get(k) or [])))
     for k, fn in [("first_date", min), ("published_date", min), ("updated_date", max)]:

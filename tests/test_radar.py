@@ -172,6 +172,17 @@ class Pipeline(unittest.TestCase):
                 with self.assertRaisesRegex(RuntimeError, "预算"):
                     c.get("https://example.org")
 
+    def test_language_quality_and_acoustic_scope(self):
+        from radar.offline import acceptable
+
+        self.assertFalse(acceptable("Massive MIMO precoding", "大规模海事组织"))
+        self.assertTrue(acceptable("Massive MIMO precoding", "大规模 MIMO 预编码"))
+        self.assertFalse(
+            classify(sample(title="Acoustic Multi-User MIMO for Personal Sound Zones"))[
+                0
+            ]
+        )
+
     def test_cache(self):
         from io import BytesIO
 
