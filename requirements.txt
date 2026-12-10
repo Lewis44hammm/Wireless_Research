@@ -1,0 +1,2 @@
+# Python >=3.11。Unix 使用系统时区库，Windows 安装 IANA 时区数据。
+tzdata>=2025.2; sys_platform == "win32"

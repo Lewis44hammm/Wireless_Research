@@ -1,0 +1,304 @@
+[
+  {
+    "arxiv_id": "2612.12550",
+    "title": "Task-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO",
+    "title_zh": "面向 FDD 多用户 MIMO 的任务导向反馈与 3GPP 码本预编码",
+    "summary_zh": "eCoPrec 将下行导频、终端量化反馈和基站的码本选择联合训练。终端上报有限比特，基站根据所有用户的反馈选择 Type I 或 Type II 预编码方向，并以多用户和速率衡量整条链路。",
+    "authors": [
+      "Yongqiang Zhang",
+      "Qurrat-Ul-Ain Nadeem"
+    ],
+    "affiliations": [
+      "New York University Abu Dhabi",
+      "NYUAD Wireless Center",
+      "NYU Tandon School of Engineering"
+    ],
+    "abstract": "In frequency-division duplexing (FDD) multi-user multiple-input multiple-output (MIMO) downlink systems, channel state information (CSI) acquisition relies on downlink CSI-reference signal (CSI-RS) transmission and finite-rate user equipment (UE) feedback. The 3rd Generation Partnership Project (3GPP) specifies Type I and Type II codebooks to enable structured finite-rate CSI feedback. In this paper, rather than explicitly reconstructing the channels at the BS, we investigate a task-oriented approach in which the limited UE feedback is optimized directly for the subsequent multi-user precoding decision. Specifically, we jointly design the CSI-RS, distributed feedback policies at the UEs, and a codebook-constrained multi-user precoding policy at the BS to maximize the downlink sum rate. Each UE maps its received CSI-RS observations to finite-rate feedback using a neural network followed by finite scalar quantization (FSQ), while the BS jointly maps the feedback from all UEs to transmit precoding directions drawn from the 3GPP Type I or Type II codebook. We refer to the resulting framework as end-to-end codebook-based precoding (eCoPrec), whose components are jointly trained under the sum-rate maximization objective. Numerical results demonstrate that eCoPrec outperforms learning-based baselines under the same CSI-RS overhead and feedback payload, despite constraining the final data precoding directions to the Type I/II codebooks.",
+    "first_date": "2026-12-08",
+    "updated_date": null,
+    "published_date": null,
+    "doi": null,
+    "venue": null,
+    "url": "https://arxiv.org/abs/2612.12550",
+    "pdf": "https://arxiv.org/pdf/2612.12550",
+    "code": null,
+    "dataset": null,
+    "weights": null,
+    "basis": "全文核验",
+    "source_note": "arXiv v1 full text checked: Sections III-D and IV-A/B; Figure 2; metadata submission comments.",
+    "analysis": {
+      "problem": "有限导频长度和反馈比特数下，怎样让反馈直接服务于多用户下行传输？",
+      "innovation": "将 3GPP 码本约束施加在最终下行预编码方向上，同时联合调整导频和用户反馈。",
+      "method": "终端共用神经编码器，通过有限标量量化形成报告。基站用 Transformer 处理多用户信息，训练目标为期望和速率。",
+      "io": "各终端的带噪 CSI-RS 观测 → 有限比特 → 每用户码字方向与功率。",
+      "experiments": "默认 28 GHz、16 根基站天线、4 个用户、每用户 2 条传播路径。第 IV 节分别改变用户数、天线数和信噪比。",
+      "baselines": "PCSI-RZF（理想终端 CSI 与量化方向）、LF-RZF、LCE-ZF。",
+      "results": "图 2 的 Type II 设置中，eCoPrec 与 PCSI-RZF 的和速率差距从 2 用户时的 9.2% 降至 6 用户时的 1.3%。",
+      "complexity": "每次实现的注意力块开销为 O(N_blk × (K²D + KD²))。K 为用户数，D 为特征维度。",
+      "limitations": "实验基于几何信道仿真。用户数和天线数扫描是否使用同一组权重，需另行核对。",
+      "connection": "直接对应 CSI 反馈与预编码联合优化、Type II 码本及 ZF/RZF 对照。",
+      "reading": "先读第 IV-A 节。理解 PCSI-RZF 对终端 CSI 与基站预编码可行域的假设，才能解释图 2 的性能差距。",
+      "reproduction": "先固定天线数、导频长度和反馈位数，重建 LF-RZF 与 LCE-ZF；再比较同预算下的平均和速率。"
+    },
+    "sources": [
+      "https://arxiv.org/abs/2612.12550",
+      "https://arxiv.org/html/2612.12550v1"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "environment": "Python 3.11，PyTorch 2.4.1",
+    "hardware": "论文实验使用 Intel Core i9-14900HX、NVIDIA RTX 3500 Ada Laptop GPU 和 64 GB 内存。最低要求待核实。"
+  },
+  {
+    "arxiv_id": "2612.12631",
+    "title": "Rethinking Deep Learning for FDD Massive MIMO: Interpretable Feedback and Precoding",
+    "title_zh": "重新审视 FDD 大规模 MIMO 中的深度学习：可解释的反馈与预编码",
+    "summary_zh": "终端估计并量化带有物理意义的信道方向、幅度和相位。基站先从这些索引构造代理信道并计算 RZF，再由神经网络修正预编码器。两端网络可以分别训练。",
+    "authors": [
+      "Yongqiang Zhang",
+      "Qurrat-Ul-Ain Nadeem"
+    ],
+    "affiliations": [
+      "New York University Abu Dhabi",
+      "NYUAD Wireless Center",
+      "NYU Tandon School of Engineering"
+    ],
+    "abstract": "Multiuser precoding in frequency-division duplexing (FDD) massive multiple-input multiple-output (MIMO) systems relies on channel information inferred from a short downlink training sequence and conveyed using a limited number of feedback bits. While end-to-end deep learning designs are the state of the art for this problem, their discrete feedback representations rely on learning mechanisms originally developed for other machine-learning tasks. In doing so, they do not explicitly exploit established results on finite-rate feedback and multiuser precoding. In this paper, we introduce a feedback and precoding scheme that builds on classical finite-rate feedback and precoding principles, while using deep learning selectively where mathematical model-based methods are limited. At each user, a deep neural network (DNN) extracts an initial channel direction from the received pilots, while mathematical model-based processing determines a refinement direction along with its relative amplitude and phase. Their quantization indices form the feedback report. From these indices, the base station (BS) constructs a channel proxy, computes a regularized zero-forcing (RZF) precoder in closed form, and uses a second DNN to learn a residual correction. The two DNNs are trained with separate loss functions, avoiding the need to propagate surrogate gradients through the discrete feedback bits. Simulation results show that the proposed scheme consistently outperforms the end-to-end deep learning-based designs across all considered feedback budgets and signal-to-noise ratios (SNRs), with the largest gains when the feedback budget is small and the SNR is high.",
+    "first_date": "2026-12-08",
+    "updated_date": null,
+    "published_date": null,
+    "doi": null,
+    "venue": null,
+    "url": "https://arxiv.org/abs/2612.12631",
+    "pdf": "https://arxiv.org/pdf/2612.12631",
+    "code": null,
+    "dataset": null,
+    "weights": null,
+    "basis": "全文核验",
+    "source_note": "arXiv v1 full text checked: Sections III and IV; Figure 1; Table I.",
+    "analysis": {
+      "problem": "如何让有限比特反馈具有可解释的物理含义，并减少离散反馈端到端训练的困难？",
+      "innovation": "将方向估计与预编码残差交给两个独立学习模块，同时保留可计算的量化参数和 RZF。",
+      "method": "终端估计初始方向并以最小二乘求细化参数。基站闭式求 RZF，随后学习残差。",
+      "io": "导频观测 → 物理参数量化索引 → 多用户下行预编码矩阵。",
+      "experiments": "第 IV 节采用 64 根基站天线、2 个用户、导频长度 8；默认每用户 20 比特，信噪比 10 dB。",
+      "baselines": "完美 CSIT 的 RZF、ASA-ST、熵编码方法、VQ-VAE、DNN-CE。",
+      "results": "图 1 中 SNR 为 10 dB、每用户反馈 5 比特时，和速率较文中所有学习对照至少高 12.3%。",
+      "complexity": "表 I 报告每个信道实现的两端推理时间合计 1.26 ms；测试平台见环境字段。",
+      "limitations": "证据来自仿真。跨用户数、阵列规模迁移及 Apple Silicon 性能仍待验证。",
+      "connection": "通过统一的反馈预算分析模型驱动网络相对端到端网络及 RZF 的得失。",
+      "reading": "图 1 与表 I 可一起读，用于区分有限反馈下的速率收益和额外推理时间。",
+      "reproduction": "建议先复现完美 CSIT 的 RZF 与代理信道 RZF，再加入神经残差，记录速率与逐样本延迟。"
+    },
+    "sources": [
+      "https://arxiv.org/abs/2612.12631",
+      "https://arxiv.org/html/2612.12631v1"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "environment": "PyTorch 2.3",
+    "hardware": "论文实验使用 NVIDIA RTX 3500 Ada Laptop GPU 与 Intel Core i9-14900HX。最低要求待核实。"
+  },
+  {
+    "arxiv_id": "2611.04927",
+    "title": "Interpretability Analysis of End-to-End Learned CSI Feedback for Precoding-Oriented Massive MIMO",
+    "title_zh": "面向大规模 MIMO 预编码的端到端学习 CSI 反馈可解释性分析",
+    "summary_zh": "作者追踪导频、反馈表示和预编码向量随反馈预算的变化。严格的反馈约束导致离散聚类；宽松预算下，表示逐渐保留角度信息，预编码也呈现更强的干扰抑制特性。",
+    "authors": [
+      "Roberta Bucchignani",
+      "Furkan Bagci",
+      "Jalal Jalali",
+      "Natasha Devroye"
+    ],
+    "affiliations": [
+      "University of Illinois Chicago",
+      "Northeastern University",
+      "JuliaSpace LLC"
+    ],
+    "abstract": "Recent end-to-end learning frameworks jointly optimize pilot design, channel state information (CSI) feedback, and downlink precoding, achieving strong performance under limited feedback overhead in massive multiple-input multiple-output (MIMO) networks. However, the internal representations and decision-making strategies learned by these architectures remain largely unexplored. This paper presents an interpretability analysis of a precoding-oriented end-to-end CSI feedback framework using explainable artificial intelligence (xAI) techniques. Building on a validated learned architecture, we investigate the structure of the learned pilots, latent feedback representations, and precoding vectors through low-dimensional visualization, density-based clustering, and cross-block representation analysis. The results reveal that the learned system undergoes a transition as the feedback constraint is relaxed. Under stringent feedback budgets, the encoder develops clustered latent representations and quantized precoding behavior. As additional feedback resources become available, the learned representations evolve into smooth geometry-preserving manifolds that retain physically meaningful channel characteristics such as dominant angular information, while enabling more adaptive precoding decisions. Furthermore, the learned pilot signals naturally form complementary sensing patterns aligned with the underlying channel statistics. The analysis also reveals a shift from gain-driven beamforming strategies under severe compression to increasingly interference-aware precoding as the feedback budget increases. These findings provide new insight into how end-to-end learned CSI feedback systems balance compression efficiency and communication performance and establish a general framework for interpreting learned communication architectures.",
+    "first_date": "2026-11-03",
+    "updated_date": null,
+    "published_date": null,
+    "doi": null,
+    "venue": null,
+    "url": "https://arxiv.org/abs/2611.04927",
+    "pdf": "https://arxiv.org/pdf/2611.04927",
+    "code": null,
+    "dataset": null,
+    "weights": null,
+    "basis": "全文核验",
+    "source_note": "arXiv v1 full text checked: Section IV; Section V-A; Tables II and III; submission note on first page.",
+    "analysis": {
+      "problem": "端到端反馈链路会保留哪些信道几何信息，它们又如何影响预编码？",
+      "innovation": "联合检查学习所得的导频、终端隐表示及基站预编码向量，并将聚类行为与主导离开角关联。",
+      "method": "t-SNE 降维、按物理量着色、基于密度的聚类与跨模块表示比较。",
+      "io": "终端导频实部和虚部 → 反馈隐表示；各用户反馈拼接 → 基站预编码矩阵。",
+      "experiments": "表 II 的主设置为 64 根基站天线、2 个用户、3.5 GHz、导频长度 8。第 V-E 节另考察用户密度。",
+      "baselines": "第 V-A 节包括完美 CSIT 的 ZF 对照。",
+      "results": "第 V 节报告：在严格压缩下，隐表示聚成少量簇；放宽反馈后，表示随主导离开角发生连续变化。",
+      "limitations": "二维投影的几何图形取决于样本和可视化设置，解释时需同时查看速率与干扰结果。",
+      "connection": "适合分析反馈开销影响预编码性能的机制，尤其是基站如何利用反馈抑制干扰。",
+      "reading": "表 II、III 给出了几何信道与网络尺寸，可用于解释第 V 节的表示图。",
+      "reproduction": "建议固定随机种子和待可视化样本，在不同反馈预算下重复投影并记录对应的和速率。"
+    },
+    "sources": [
+      "https://arxiv.org/abs/2611.04927",
+      "https://arxiv.org/html/2611.04927v1"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "arxiv_id": "2610.11558",
+    "title": "Model-Driven Deep Learning with Rank-One Sensing for Efficient CSI Feedback",
+    "title_zh": "采用秩一感知的模型驱动深度学习高效 CSI 反馈",
+    "summary_zh": "LRP 利用多径信道低秩先验，在终端测量秩一分量，在基站组合这些分量以重建 CSI。DCRNetV2 再用门控空洞卷积分支补偿有限秩近似的误差。作者同时提供训练与评估代码及预训练权重。",
+    "authors": [
+      "Shunpu Tang",
+      "Qianqian Yang",
+      "Seung-Woo Ko",
+      "Jihong Park",
+      "Kaibin Huang"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Inha University",
+      "Singapore University of Technology and Design",
+      "The University of Hong Kong"
+    ],
+    "abstract": "Downlink channel state information (CSI) feedback is essential for beamforming optimization in frequency-division duplex (FDD) massive multiple-input multiple-output (MIMO) systems. However, the feedback overhead increases with the number of antennas and subcarriers, posing a major challenge to practical deployment. Although recent deep learning (DL)-based methods reduce this overhead by compressing CSI at the user equipment (UE) and reconstructing it at the base station (BS), most of them treat CSI as a generic image and rely on convolutional or Transformer architectures. As a result, the low-rank multipath prior is insufficiently exploited, while non-negligible computation is introduced at both the UE and the BS. To address this issue, we propose a low-rank prior (LRP)-guided CSI feedback framework that performs structured sensing and reconstruction directly over rank-one channel components. Specifically, the LRP encoder conducts learnable rank-one sensing to obtain path-aware measurements at the UE, while the LRP decoder reconstructs CSI through rank-one synthesis at the BS, avoiding the iterative recovery required by classical solvers. To compensate for finite-rank approximation residuals, we extend our previous DCRNet into DCRNetV2 by incorporating the proposed LRP backbone and gated dilated-convolutional residual branches. Experiments on multiple datasets and scenarios show that the proposed methods achieve a better accuracy-complexity tradeoff than existing model-based and DL-based baselines. In particular, standalone LRP achieves more than $10$~dB NMSE improvement over model-based baselines with much lower complexity, while DCRNetV2 achieves comparable accuracy to state-of-the-art Transformer-based methods with only about one-fifth of the complexity. The source code is available at https://github.com/tangshunpu/DCRNetV2.",
+    "first_date": "2026-10-08",
+    "updated_date": null,
+    "published_date": null,
+    "doi": null,
+    "venue": null,
+    "url": "https://arxiv.org/abs/2610.11558",
+    "pdf": "https://arxiv.org/pdf/2610.11558",
+    "code": "https://github.com/tangshunpu/DCRNetV2",
+    "dataset": "https://github.com/tangshunpu/RT-CSI",
+    "weights": "https://github.com/tangshunpu/DCRNetV2/tree/main/weights",
+    "basis": "全文核验",
+    "source_note": "arXiv v1 full text checked: Sections III–V; Tables I–III; linked author repository README, requirements and weights.",
+    "analysis": {
+      "problem": "能否利用多径结构，在较低计算量下压缩和恢复下行 CSI？",
+      "innovation": "针对秩一信道成分学习感知与合成，在模型驱动的主分支上叠加可调的残差恢复。",
+      "method": "低秩感知和重建（LRP）与门控空洞卷积残差分支构成 DCRNetV2。",
+      "io": "角度–时延域 CSI → 压缩测量 → 重建 CSI。",
+      "experiments": "COST 2100 室内外；32 根基站天线、1024 个 OFDM 子载波。另有射线追踪场景。主要指标为 NMSE 和 FLOPs。",
+      "baselines": "ISTA、FISTA、CsiNet、CRNet、DCRNet、TransNet 等。详见第 V-B 节。",
+      "results": "表 II 的室内压缩比 1/4 下，mini 版 NMSE 为 −31.00 dB，对照 DCRNet-1× 为 −28.04 dB。",
+      "complexity": "上述同一配置的计算量分别为 2.83 M 和 4.01 M FLOPs。",
+      "limitations": "上述定量比较限定在 COST 2100 的特定压缩比和场景。部署延迟还依赖模型转换与硬件。",
+      "connection": "具备同场景、同压缩比的重建误差与 FLOPs 对照，适合作为模型驱动 CSI 反馈基线。",
+      "reading": "表 II 可直接对照模型容量、计算量与 NMSE；仓库同时提供权重和评估入口。",
+      "reproduction": "先加载室内场景、压缩比 1/4 的 mini 权重，按仓库默认的分批 NMSE 计算方式核对表 II，再测试其他场景。"
+    },
+    "sources": [
+      "https://arxiv.org/abs/2610.11558",
+      "https://arxiv.org/html/2610.11558v1",
+      "https://github.com/tangshunpu/DCRNetV2",
+      "https://github.com/tangshunpu/RT-CSI",
+      "https://github.com/tangshunpu/DCRNetV2/tree/main/weights",
+      "https://github.com/tangshunpu/DCRNetV2/blob/main/evaluate.py",
+      "https://github.com/tangshunpu/DCRNetV2/blob/main/requirements.txt"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "environment": "仓库要求 PyTorch ≥1.10、NumPy ≥1.20、SciPy ≥1.7。",
+    "hardware": "作者说明可按需安装 CUDA 版本。最低内存及 GPU 要求待核实。",
+    "apple_silicon": "作者的 evaluate.py 支持 --device cpu，可尝试在 Apple Silicon CPU 上评估预训练模型。本站未实际运行，耗时和内存待核实。"
+  },
+  {
+    "arxiv_id": "2610.16796",
+    "title": "Generative Deep Learning for CSI Feedback in Massive MIMO via Channel Distribution Prediction",
+    "title_zh": "基于信道分布预测的大规模 MIMO 生成式深度学习 CSI 反馈",
+    "summary_zh": "PAC 根据历史 CSI 预测下一帧离散表示的概率，并用预测概率对实测帧做熵编码。运动突然改变时，概率失配主要影响码长，重建精度仍由当前帧的量化决定。",
+    "authors": [
+      "Liujia Yao",
+      "Changsheng You",
+      "Chao Zhou",
+      "Yi Gong",
+      "Chengwen Xing"
+    ],
+    "affiliations": [
+      "Southern University of Science and Technology",
+      "Beijing Institute of Technology"
+    ],
+    "abstract": "Existing deep-learning-based channel state information (CSI) feedback methods reduce feedback overhead by compressing high-dimensional CSI into low-dimensional representations and/or exploiting historical CSI to predict future CSI. However, these methods may become unreliable when user equipment (UE) suddenly changes its motion. To address this issue, we propose a prediction-aided coding (PAC) framework for generative CSI feedback, which adaptively encodes CSI based on predicted channel/CSI distributions and the observed CSI in real time. Each CSI frame is represented by multiple CSI tokens obtained without using historical CSI, making token generation robust to abrupt UE motion. In the first stage, the conditional distribution, instead of a deterministic value, of the next-frame CSI tokens is predicted based on historical tokens. In the second stage, once the next frame arrives, the predicted distribution is used for variable-length entropy coding of its CSI tokens. To further reduce feedback overhead and inference latency, we propose efficient designs for both stages. For the first stage, a customized causal Transformer with a new positional embedding strategy accurately predicts next-frame token probabilities. For the second stage, a parallel causal decoding strategy reduces the inference latency caused by sequential token decoding. Extensive experiments show that, compared with existing history-aware baselines, PAC reduces feedback overhead by approximately 72% to 84% while achieving higher reconstruction accuracy. Additionally, PAC maintains CSI reconstruction accuracy under random-walk trajectories, whereas existing history-aware baselines suffer sharp degradation in reconstruction accuracy.",
+    "first_date": "2026-10-12",
+    "updated_date": null,
+    "published_date": null,
+    "doi": null,
+    "venue": null,
+    "url": "https://arxiv.org/abs/2610.16796",
+    "pdf": "https://arxiv.org/pdf/2610.16796",
+    "code": null,
+    "dataset": null,
+    "weights": null,
+    "basis": "全文核验",
+    "source_note": "arXiv v1 full text checked: Sections III–VII; Table III; Section VIII; first-page code availability statement.",
+    "analysis": {
+      "problem": "利用历史 CSI 减少反馈时，怎样保持用户突然转向时的重建精度？",
+      "innovation": "用时序预测确定熵编码概率，让当前帧的表示由当前实测 CSI 生成。",
+      "method": "ECVQ-VAE 对每帧生成 token；因果 Transformer 预测分布，分组并行解码降低顺序依赖。",
+      "io": "当前 CSI 和历史 token → 可变长比特流 → 解码 token 与重建 CSI。",
+      "experiments": "表 III 包含 DeepMIMO v3 的室内外场景和 COST 2100 室内场景，另评估随机行走等轨迹。",
+      "baselines": "时序 LSTM 反馈、基于马尔可夫预测的差分反馈以及忽略历史的帧内压缩方法。",
+      "results": "第 VIII 节总结，在作者的 DeepMIMO 对照中，PAC 相对两种使用历史的基线减少约 72%–84% 的反馈开销。",
+      "limitations": "预印本首页说明代码计划在接收后公开。此次核验未确认公开实现。",
+      "connection": "适合跟踪时域 CSI 编码与反馈开销，对应轨迹变化下的模型泛化问题。",
+      "reading": "先读图 3 和第 III-B 节，可区分码长变化与 CSI 重建误差。",
+      "reproduction": "建议分别记录每帧比特数和 NMSE，在直行和突转轨迹下测试同一模型。"
+    },
+    "sources": [
+      "https://arxiv.org/abs/2610.16796",
+      "https://arxiv.org/html/2610.16796v1"
+    ],
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+  },
+  {
+    "arxiv_id": "2609.27505",
+    "title": "Codebook-Based Effective CSI Feedback for Precoding Design in MIMO Systems",
+    "title_zh": "面向 MIMO 预编码设计的码本式有效 CSI 反馈",
+    "summary_zh": "终端用预编码导频计算接收合并器，再将合并后的有效信道量化反馈。基站据此迭代更新预编码。该机制将接收端干扰抑制纳入反馈，沿用已有的波束域反馈结构。",
+    "authors": [
+      "Bikshapathi Gouda",
+      "Antti Arvola",
+      "Juha Karjalainen",
+      "Sami Hakola",
+      "Antti Tölli"
+    ],
+    "affiliations": [
+      "University of Oulu",
+      "Skylo Technologies Europe Oy",
+      "Nokia"
+    ],
+    "abstract": "Downlink multi-user multiple-input multiple-output (MIMO) precoding with limited channel state information (CSI) feedback in multi-cell systems is studied. Conventional codebook-based CSI feedback compresses the UE-specific physical channels, which leaves an inherent mismatch between the base-station (BS) precoders and the interference-aware UE combiners. To address this limitation, an effective CSI (ECSI) feedback framework is proposed in which UEs compute their linear combiners from precoded downlink pilots, construct corresponding post-combining effective channels, and report compact quantized representations using the same payload structure as in conventional schemes. The BS reconstructs the effective CSI and iteratively refines its precoders through over-the-air signaling without incurring additional downlink overhead. Analytical expressions are derived to characterize the effective-channel estimation error under both conventional CSI and ECSI feedback, explicitly capturing the impact of beam selection and rank truncation. Simulations demonstrate fast convergence within a few iterations and up to 30\\% average sum-rate improvement over conventional CSI-based precoding, with gains reaching 100\\% at the 10th percentile of per-stream rates in interference-limited conditions.",
+    "first_date": "2026-09-23",
+    "updated_date": null,
+    "published_date": null,
+    "doi": null,
+    "venue": null,
+    "url": "https://arxiv.org/abs/2609.27505",
+    "pdf": "https://arxiv.org/pdf/2609.27505",
+    "code": null,
+    "dataset": null,
+    "weights": null,
+    "basis": "全文核验",
+    "source_note": "arXiv v1 full text checked: Sections III–VI; Figures 4–8; submission comments distinguish journal submission from earlier conference work.",
+    "analysis": {
+      "problem": "多小区 MIMO 中，压缩物理信道如何反映接收合并带来的干扰抑制？",
+      "innovation": "利用码本上报合并后的有效信道，将合并器选择纳入基站的预编码更新。",
+      "method": "基站发送预编码导频，终端计算线性合并器并量化有效信道，基站使用反馈迭代。",
+      "io": "预编码导频观测 → 有效信道的量化波束域系数 → 更新的下行预编码器。",
+      "experiments": "图 4–8 分别改变报告波束数、天线数、用户数、量化精度及角度扩展。",
+      "baselines": "传统 CSI-SC、CSI-IC 与对应有效信道方法 ECSI-SC、ECSI-IC。",
+      "results": "第 VI 节总结，在该文仿真范围内，平均和速率相对传统 CSI 预编码最高提升 30%。",
+      "limitations": "增益依赖反馈精度与干扰条件。例如图 7 中量化位数低时，协调带来的额外收益有限。",
+      "connection": "把码本反馈内容与接收合并、预编码设计放在同一优化链路内，可作为传统方法的对照。",
+      "reading": "图 7 可帮助判定增加反馈精度与启用多小区协调的收益分别来自哪里。",
+      "reproduction": "建议先实现单小区反馈对照，再加多小区干扰，固定波束数后扫描幅度与相位量化位数。"
+    },
+    "sources": [
+      "https://arxiv.org/abs/2609.27505",
+      "https://arxiv.org/html/2609.27505v1"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

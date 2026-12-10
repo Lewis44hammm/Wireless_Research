@@ -1,0 +1,598 @@
+{
+  "Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence": {
+    "title_zh": "面向 AI 原生空口的无线世界模型：可泛化物理层智能的多模态基础模型",
+    "summary_zh": "该模型以密集预测和深层自监督保留无线信号的时空结构，并引入电磁表征正则项，降低表示坍缩风险。"
+  },
+  "Feeding Back Only What the Orbit Cannot Predict: Ephemeris-Aided Learned CSI Feedback for LEO Satellite Downlinks": {
+    "title_zh": "只反馈轨道无法预测的信息：面向低轨卫星下行的星历辅助学习式 CSI 反馈",
+    "summary_zh": "终端仅上报轨道几何难以解释的信道变化。星上循环网络处理延迟的有限比特报告，并结合星历方向向量进行展开式 WMMSE 预编码。"
+  },
+  "Energy-Efficient Full-Duplex HAPS Relaying for Integrated Terrestrial-NTN": {
+    "title_zh": "面向地面与非地面融合网络的节能全双工高空平台中继",
+    "summary_zh": "高空平台为毫米波小区的边缘用户中继。作者在残余自干扰、功率和服务质量约束下联合优化基站与平台的混合预编码和接收合并。"
+  },
+  "Scenario-Adaptive Power Allocation for Channel-Charting-Based Secure Cell-Free MIMO": {
+    "title_zh": "基于信道图谱的安全无小区 MIMO 场景自适应功率分配",
+    "summary_zh": "系统使用投影零迫控制向排除区域的泄漏，并由软演员–评论家算法根据当前信道与泄漏统计量分配保护功率。"
+  },
+  "Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks": {
+    "title_zh": "面向低轨卫星网络可扩展分布式波束成形的联邦学习策略",
+    "summary_zh": "作者以统计 CSI 设计协同卫星混合波束成形，分别研究纵向和横向联邦学习，使卫星能够在本地推理。"
+  },
+  "Morphing-Triggered Two-Timescale Hybrid Beamforming for Flexible Intelligent Metasurfaces": {
+    "title_zh": "面向柔性智能超表面的形变触发双时间尺度混合波束成形",
+    "summary_zh": "慢时标按超表面形状选择射频配置，快时标更新数字预编码。触发条件考虑硬件重配置开销。"
+  },
+  "Heterogeneous Multi-Agent Reinforcement Learning for SIM-assisted Joint Wave-Digital Beamforming Design": {
+    "title_zh": "面向堆叠智能超表面波域与数字域联合波束成形的异构多智能体强化学习",
+    "summary_zh": "作者以异构多智能体近端策略优化处理不同硬件约束，并用双分支网络结合局部信道与全局空间相关性。"
+  },
+  "ComHymba: Low-Complexity Hierarchical Hybrid Foundation Model for Wireless Communications": {
+    "title_zh": "ComHymba：面向无线通信的低复杂度分层混合基础模型",
+    "summary_zh": "作者在多项无线下游任务、不同传播环境和跨仿真器适配中评估模型，重点考察计算代价与任务表现的权衡。"
+  },
+  "Joint Antenna Selection and Digital Beamforming for Near-Field XL-MIMO: Visibility-Region-Guided Optimization and Graph Neural Networks": {
+    "title_zh": "近场 XL-MIMO 的联合天线选择与数字波束成形：可见区域引导的优化与图神经网络",
+    "summary_zh": "算法利用逐径可见性缩小候选天线集，再以稀疏 WMMSE 优化选择与预编码。论文还提出无监督图网络解法。"
+  },
+  "Energy-Efficient RIS-Assisted User-Centric Cell-Free Massive MIMO: A Game-Theoretic Framework": {
+    "title_zh": "面向 RIS 辅助用户中心式无小区大规模 MIMO 的节能博弈框架",
+    "summary_zh": "系统考虑不完美 CSI、导频复用和接入点最大比预编码，交替优化接入点关联与下行功率，并以局部博弈求解关联。"
+  },
+  "WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model": {
+    "title_zh": "WiFo-MiWorld：融合无线基础模型的多模态通感世界模型",
+    "summary_zh": "该方法在共享预测状态空间中结合无线基础模型先验与预训练动力学模型，评估多任务预测、少样本泛化和跨模态互补性。"
+  },
+  "LaMT: Layered Multibeam Transmission for Thousand-Beam LEO Satellite Communications": {
+    "title_zh": "LaMT：面向低轨卫星千波束通信的分层多波束传输",
+    "summary_zh": "LaMT 分别以码本波束、位置相关的稀疏波束合成和组内预编码处理不同时间尺度的变化，并分析复用预编码权重的频谱效率损失。"
+  },
+  "FoCI-UniX: A Unified Foundation Model for Cross-Band CSI Reconstruction": {
+    "title_zh": "FoCI-UniX：用于跨频段 CSI 重建的统一基础模型",
+    "summary_zh": "模型将源频段 CSI 与目标频段的稀疏含噪导频结合，以同一组权重恢复不同频段组合的稠密复值 CSI。"
+  },
+  "User-Specific Symbol-Level Precoding Design for MU-MISO Communications with Multi-Level Modulations": {
+    "title_zh": "面向多电平调制 MU-MISO 通信的用户专属符号级预编码设计",
+    "summary_zh": "方案为各用户设置独立缩放因子，在保持建设性干扰和满足总功率约束的条件下最小化平均有效噪声方差。"
+  },
+  "Joint Antenna Selection and Codebook Design for Movable Antenna Arrays": {
+    "title_zh": "可移动天线阵列的联合天线选择与码本设计",
+    "summary_zh": "作者考察阵列位置与码本波束的匹配问题，比较传统 DFT 码本与考虑几何结构的导向码本在非均匀阵列中的表现。"
+  },
+  "Pilot-Efficient Channel Reconstruction and Port Selection for Multi-User Fluid Antenna Systems": {
+    "title_zh": "多用户流体天线系统的低导频开销信道重建与端口选择",
+    "summary_zh": "作者用少量端口的带噪观测训练高斯过程以估计完整信道，并比较最大跨度、顺序和正交端口选择策略。"
+  },
+  "Covariance-Adaptive Channel Reconstruction for Multi-User Fluid Antenna Systems": {
+    "title_zh": "多用户流体天线系统的协方差自适应信道重建",
+    "summary_zh": "在仅部分端口可观测的上行链路中，作者比较三种核函数选择或加权策略，以降低高斯过程重建对已知空间协方差的依赖。"
+  },
+  "Movable Antennas in FDD MIMO Systems: PMI Codebook Design Toward 3GPP Standardization": {
+    "title_zh": "FDD MIMO 中的可移动天线：面向 3GPP 标准化的 PMI 码本设计",
+    "summary_zh": "作者为双极化四位置阵列修正码本波束基与角度采样，并提出三种位置指示方案，比较反馈开销与可移动范围。"
+  },
+  "Tensor Decomposition in Wireless Communications: From Mathematical Foundations to Practical Implementation for 6G MIMO-OFDM Systems": {
+    "title_zh": "无线通信中的张量分解：从数学基础到 6G MIMO-OFDM 系统实现",
+    "summary_zh": "本教程从张量操作和分解的唯一性条件入手，说明如何利用信道在空间、频率和时间上的耦合结构开展信号处理。"
+  },
+  "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models": {
+    "title_zh": "通过感知图结构的 token 粗化提高 Transformer 无线基础模型效率",
+    "summary_zh": "WiCoM 利用无线测量的稀疏图结构和局部信号信息合并 token，在不重新训练模型的情况下减少处理开销。"
+  },
+  "Detecting Transmit Precoding in Commodity Wi-Fi Channel State Information and Its Effect on Measured Channel Statistics": {
+    "title_zh": "识别商用 Wi-Fi CSI 中的发射预编码及其对实测信道统计量的影响",
+    "summary_zh": "论文研究如何判别商用 Wi-Fi 导出的 CSI 是否含有发射预编码，并分析这种处理对测得的信道统计量的影响。"
+  },
+  "Label-Free Performance Monitoring of Wireless Foundation Models: Error Estimation, Drift Detection, and Estimator Selection in O-RAN": {
+    "title_zh": "无线基础模型的无标签性能监测：O-RAN 中的误差估计、漂移检测与估计器选择",
+    "summary_zh": "作者研究在缺少真值标签时监测无线基础模型，目标包括估算误差、发现分布变化以及选择估计器。"
+  },
+  "Beamforming Design for Multi-user MIMO Near-Field ISAC Systems with Movable Antennas": {
+    "title_zh": "配备可移动天线的多用户 MIMO 近场通感一体化系统波束成形设计",
+    "summary_zh": "作者在基站采用线性或零迫预编码时，交替优化接收合并以及用户端、基站端的天线位置，比较可移动与固定阵列。"
+  },
+  "GNN-Based Joint Split Processing and Fronthaul Bit Allocation for Cell-Free Massive MIMO": {
+    "title_zh": "基于图神经网络的无小区大规模 MIMO 分割处理与前传比特联合分配",
+    "summary_zh": "无监督二部图网络从大尺度信道统计量预测逐波束比特分配，将上下行分割处理与前传传输、睡眠及基带功耗一并考虑。"
+  },
+  "Fire and Forget OFDM Pilots: Transformer-Based Dynamic Wireless Channel Tracking for 5G NR": {
+    "title_zh": "仅初始发送 OFDM 导频：基于 Transformer 的 5G NR 动态无线信道跟踪",
+    "summary_zh": "终端仅在上行链路开始时发送一组导频，接收机随后跟踪信道。作者从单子载波推广到多子载波，并对比不同移动速度下的开销和吞吐量。"
+  },
+  "Feedback-Efficient Beam-User Association for Near-Field mmWave Hybrid Beamforming Systems": {
+    "title_zh": "近场毫米波混合波束成形系统中的低反馈开销波束–用户关联",
+    "summary_zh": "作者限制终端上报的候选波束，以少量反馈支持波束与用户匹配，并与全指标上报时的和频谱效率进行比较。"
+  },
+  "Symbol-Level Precoding With Microwave Linear Analog Computers (MiLACs): Performance Limits and Stem-Connected Hardware Design": {
+    "title_zh": "使用微波线性模拟计算机的符号级预编码：性能极限与干线连接硬件设计",
+    "summary_zh": "作者推导理想 MiLAC 达到全数字符号级预编码性能的条件，并在有限调谐范围和离散状态下联合优化模拟网络与符号块。"
+  },
+  "UV3CP: Universal ViT-Based 3D Channel Predictor for MIMO-OFDM Systems": {
+    "title_zh": "UV3CP：用于 MIMO-OFDM 的通用视觉 Transformer 三维信道预测器",
+    "summary_zh": "模型从频率、时间和空间三维捕捉信道依赖，利用二阶统计量决定各轴的分块尺寸，并调整嵌入以跨分块尺寸复用权重。"
+  },
+  "Feedback-Free FDD Cell-Free Massive MIMO With Sparse AP Activation and Dual-Mode Precoding": {
+    "title_zh": "采用稀疏接入点激活与双模式预编码的免反馈 FDD 无小区大规模 MIMO",
+    "summary_zh": "系统利用上行估计角度形成下行波束，以稀疏接入点激活降低导频开销，并随负载切换速率提升和功耗降低两种优化目标。"
+  },
+  "WiFo-D: Wireless Foundation Model Based on Discrete Representations": {
+    "title_zh": "WiFo-D：基于离散表示的无线基础模型",
+    "summary_zh": "模型学习多粒度离散 CSI 表示，作者检验极低比特反馈下的重建效果，以及向频域预测、波束预测和定位任务迁移的表现。"
+  },
+  "SFiD: Self-Supervised Fitness-Driven Optimization for Next-Generation Networking": {
+    "title_zh": "SFiD：面向下一代网络的自监督适应度驱动优化",
+    "summary_zh": "该扩散方法自行生成训练数据并迭代学习。作者以无小区大规模 MIMO 中的 RIS 相位优化等任务检验方法。"
+  },
+  "Deep Learning-Based Tri-Hybrid Multi-User MIMO Precoding: The Blessing of EM-Reconfigurable Antennas": {
+    "title_zh": "基于深度学习的三重混合多用户 MIMO 预编码：利用电磁可重构天线",
+    "summary_zh": "Tri-PNet 以 Conformer 将卷积的局部建模和 Transformer 的全局建模结合，对比电磁预编码贪心搜索的性能及在线开销。"
+  },
+  "Projection-Based Partitioned MiLAC Architecture for MU-MIMO Precoding": {
+    "title_zh": "用于多用户 MIMO 预编码的投影式分区 MiLAC 架构",
+    "summary_zh": "该架构用独立配置的模拟子网络实现面向用户的预编码，将抑制干扰所需的投影变换映射为微波网络导纳。"
+  },
+  "A Novel Reinforcement Learning Based Framework for Scalable MIMO Interference Alignment": {
+    "title_zh": "用于可扩展 MIMO 干扰对齐的强化学习框架",
+    "summary_zh": "作者先用 Transformer 预测 CSI 以降低小规模场景的信令开销，再针对大规模网络中的子空间协调提出多目标强化学习方案。"
+  },
+  "Beyond the Pseudo-Inverse: GIM Precoding for Per-Antenna Power Minimisation in MU-MIMO": {
+    "title_zh": "超越伪逆：面向 MU-MIMO 逐天线功率最小化的 GIM 预编码",
+    "summary_zh": "作者在逐天线功率限制下重新研究广义逆预编码，分析 MMSE/RZF 的峰值功率优化及高低信噪比极限，并给出次梯度算法。"
+  },
+  "Sparse Rotatable Arrays (SRAs) for Cell-Free MIMO: Network-Wide Design of Antenna Activation and Panel Orientation": {
+    "title_zh": "面向无小区 MIMO 的稀疏可旋转阵列：全网天线激活与面板朝向设计",
+    "summary_zh": "为减少硬件重配置，作者构建双时间尺度优化，使期望最小用户速率最大化，并分析视距信道中的天线分配与面板转向条件。"
+  },
+  "Adversarial Water-Filling: Theory, Algorithms, and a Domain-Specific Wireless Foundation Model": {
+    "title_zh": "对抗式注水：理论、算法与领域专用无线基础模型",
+    "summary_zh": "作者建立对抗式注水问题，学习其搜索动态，并检验模型在未见问题规模、约束结构和星座上的迁移性能。"
+  },
+  "Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN": {
+    "title_zh": "基于双时间尺度模型驱动图网络的通感一体化可移动天线定位与预编码",
+    "summary_zh": "网络以天线、用户和目标为图节点，通过可微速率及贝叶斯克拉美罗界联合训练位置与预编码策略，满足用户速率要求。"
+  },
+  "WiFo-R: Wireless Foundation Model with Recurrent Channel Representation": {
+    "title_zh": "WiFo-R：采用循环信道表示的无线基础模型",
+    "summary_zh": "WiFo-R 学习容量可选的渐进式信道表示，作者考察增加表示容量对重建性能的作用及跨信道配置的迁移效果。"
+  },
+  "Joint Optimization of Antenna Partitioning and Distortion-Aware Precoding for Massive MIMO-OFDM with Peak Cancellation and In-Band Distortion Compensation": {
+    "title_zh": "含削峰与带内失真补偿的大规模 MIMO-OFDM 天线分组及失真感知预编码联合优化",
+    "summary_zh": "作者用协方差模型估计削峰和功放失真引起的逐子载波影响，再联合调整天线分组和补偿预编码正则化参数。"
+  },
+  "Joint Source Channel Coding and Modulation for Channel State Information Feedback in 6G": {
+    "title_zh": "面向 6G CSI 反馈的联合信源信道编码与调制",
+    "summary_zh": "论文研究将联合编码调制用于终端到网络的 CSI 反馈，重点考察低信噪比下重建性能的骤降问题。"
+  },
+  "Hybrid Precoding and Combining for O-RAN Massive MIMO Systems": {
+    "title_zh": "O-RAN 大规模 MIMO 系统的混合预编码与接收合并",
+    "summary_zh": "作者在功率、恒模和前传容量约束下优化多用户下行和速率，分别用梯度法、拉格朗日乘子法设计模拟波束与数字预编码。"
+  },
+  "Multi-Step Underwater Acoustic Channel Prediction via Dual-Domain Structure Preservation and Pretrained Transformer": {
+    "title_zh": "基于双域结构保持与预训练 Transformer 的多步水声信道预测",
+    "summary_zh": "LLM4UACP 将预训练 Transformer 适配到水声信道，用保留双域结构的表示完成少样本多步预测。"
+  },
+  "PRIMO: GPU-Accelerated Joint Beamforming and RIS Placement Optimization for Outdoor-to-Indoor Coverage at FR1(C) and FR3": {
+    "title_zh": "PRIMO：面向 FR1(C) 与 FR3 室外到室内覆盖的 GPU 加速波束成形与 RIS 部署联合优化",
+    "summary_zh": "作者以校准的射线追踪数字孪生评估基站预编码、RIS 相位及安装位置的联合优化，考察不同频段下穿透损耗对室内覆盖的影响。"
+  },
+  "Prior-Aided Masked Vector Quantization CSI Feedback for FDD Massive MIMO Systems": {
+    "title_zh": "面向 FDD 大规模 MIMO 的先验辅助掩码矢量量化 CSI 反馈",
+    "summary_zh": "PM-VQ 以收发两端共享的平均角度–时延功率图作为先验，作者在 3GPP 城市宏小区仿真中检验分散多径场景下的重建误差。"
+  },
+  "LWM-TF: A Wireless Foundation Model on 5G NR Time-Frequency Resource Grids": {
+    "title_zh": "LWM-TF：面向 5G NR 时频资源网格的无线基础模型",
+    "summary_zh": "模型在 FFT 之后、信道估计之前的复值上行资源网格上预训练，采用分解式掩码自编码器学习时频表示。"
+  },
+  "CHANNELS4WORLD: An Environment-Scale Dataset for Wireless Foundation Models": {
+    "title_zh": "CHANNELS4WORLD：面向无线基础模型的环境尺度数据集",
+    "summary_zh": "作者给出十万个不同室外射频场景及其程序化生成方法，并比较不同生成设置下的地形形态、材料与收发机布局。"
+  },
+  "Near-Field Communications with Different Array Geometries: Rayleigh Distance, Channel Estimation, and Transmission Design": {
+    "title_zh": "不同阵列几何下的近场通信：瑞利距离、信道估计与传输设计",
+    "summary_zh": "文章从用户到各阵元的距离建立空间非平稳模型，并通过控制天线数和弧长比较曲面与平面阵列的近场范围。"
+  },
+  "Low-Complexity Near-Field Channel Estimation and Subcarrier-Cooperative Hybrid Precoding for Wideband XL-MIMO OFDM Systems": {
+    "title_zh": "宽带 XL-MIMO OFDM 的低复杂度近场信道估计与子载波协同混合预编码",
+    "summary_zh": "顺序稀疏贝叶斯学习用于解耦、离栅格的多径参数估计，随后利用估计出的角度、距离和时延设计协同预编码。"
+  },
+  "Soft-then-Hard: Joint Link Association and Precoding Optimization for LEO Satellite Networks": {
+    "title_zh": "先软后硬：面向低轨卫星网络的链路关联与预编码联合优化",
+    "summary_zh": "该方法先将离散关联放松为连续权重以保留候选链路，随后再确定关联；作者还利用多普勒差异区分空间角度相近的用户。"
+  },
+  "Link-Level Performance Comparison of 5G Beamforming: Reciprocity-Based SVD vs. Codebook-Based Precoding": {
+    "title_zh": "5G 波束成形链路级比较：基于互易性的 SVD 与基于码本的预编码",
+    "summary_zh": "作者在一致的 3GPP 链路仿真中比较 SRS-SVD 和 CSI-RS/PMI。其结果显示弱信道用户更受益于码本反馈，而强信道下 SVD 可支持更多空间层。"
+  },
+  "TinySense+: Entropy-Aware CSI Compression for Scalable and Adaptive Wi-Fi Sensing": {
+    "title_zh": "TinySense+：面向可扩展自适应 Wi-Fi 感知的熵感知 CSI 压缩",
+    "summary_zh": "边缘设备和服务器共享矢量量化潜在索引，并在测试时调整发送长度。作者用人体感知数据集和边缘原型评估传输量与感知精度的权衡。"
+  },
+  "Fast and Convergent Alternating GPI Precoding for Self-Backhauled Satellite-Terrestrial Networks": {
+    "title_zh": "卫星–地面自回传网络的快速收敛交替广义幂迭代预编码",
+    "summary_zh": "作者在回传可交付数据量的约束下优化用户和频谱效率，将非凸预编码问题改写成可用交替广义幂迭代求解的形式。"
+  },
+  "Ray-Tracing-Based Dynamic Channel Sounding With Autoregressive Wi-Fi CSI Prediction": {
+    "title_zh": "基于射线追踪与自回归 Wi-Fi CSI 预测的动态信道探测",
+    "summary_zh": "系统根据预测的逐流 SINR 选择探测间隔，以预测平均吞吐量为目标，并计入取得和处理 CSI 的开销。"
+  },
+  "Mutual-Coupling-Aware Joint Precoding and Antenna Positioning for Movable-Antenna MU-MIMO Systems": {
+    "title_zh": "可移动天线 MU-MIMO 系统中考虑互耦的预编码与天线位置联合设计",
+    "summary_zh": "论文用电路模型刻画收发阵元互耦，在天线电流域建立 WMMSE 交替优化，联合调整多流预编码器与天线位置。"
+  },
+  "Toward Generalized LEO Channel Prediction: A Rapid Adaptation Time-Frequency Mamba Framework": {
+    "title_zh": "面向通用低轨卫星信道预测的快速适配时频 Mamba 框架",
+    "summary_zh": "Evo-TFMamba 将时频选择性 Mamba 与元学习结合，使 CSI 预测适配卫星覆盖的不同地理区域及非平稳信道。"
+  },
+  "RFShape: An IQ-Pretrained Wireless Foundation Model for Heterogeneous IQ & CIR Representations": {
+    "title_zh": "RFShape：采用 IQ 预训练、适配异构 IQ 与 CIR 表示的无线基础模型",
+    "summary_zh": "作者调整信号输入到共享预训练编码器的方式，研究如何将 IQ 预训练得到的模型复用于不同信号表示和下游任务。"
+  },
+  "Multi-User Precoding with Stacked Intelligent Metasurfaces via Neural Reparameterization": {
+    "title_zh": "通过神经重参数化实现堆叠智能超表面多用户预编码",
+    "summary_zh": "作者把下行发射功率与多层相位优化重写为感知服务质量约束的神经模型，并比较和速率与传统数值优化的运算成本。"
+  },
+  "Resilient Cell-Free MIMO ISAC Under Uncertainties: An Impairment-Aware Graph Neural Network Framework": {
+    "title_zh": "不确定条件下的鲁棒无小区 MIMO 通感一体化：感知非理想因素的图神经网络",
+    "summary_zh": "异构图以 CSI 误差水平和杂波协方差作为边特征，使同一波束成形网络可随两种非理想因素调整。"
+  },
+  "Energy-Efficient Tri-Hybrid Beamforming with Movable Pattern-Reconfigurable Antennas": {
+    "title_zh": "采用可移动方向图可重构天线的节能三重混合波束成形",
+    "summary_zh": "作者联合优化天线位置、辐射方向图和预编码器，并把天线重配置所需的时间和能量纳入能效目标。"
+  },
+  "Ray-Tracing-Parameter-Based Lightweight Hybrid Precoding via Cascade XGBoost for Wideband Massive MIMO-OFDM Systems": {
+    "title_zh": "宽带大规模 MIMO-OFDM 中基于射线追踪参数与级联 XGBoost 的轻量混合预编码",
+    "summary_zh": "XGB-SVD 从紧凑的路径参数直接预测模拟波束码字索引，作者比较跨场景迁移效果及与深度网络的训练、推理成本。"
+  },
+  "Movable-Antenna-Empowered ISAC: 3D Ambiguity Function Analysis, Waveform Design and Antenna Position Optimization": {
+    "title_zh": "可移动天线赋能的通感一体化：三维模糊函数分析、波形设计与天线位置优化",
+    "summary_zh": "文章推导角度–距离–多普勒离散周期模糊函数，并以符号级预编码思想联合设计射频天线位置与基带波形。"
+  },
+  "Adversarial Pilot Injection Against AI-Based CSI Feedback in FDD Massive MIMO Systems": {
+    "title_zh": "FDD 大规模 MIMO 学习式 CSI 反馈面对导频干扰时的可靠性",
+    "summary_zh": "文章分析导频采集误差对估计、压缩和解码链路的影响，提示评估反馈可靠性时同时考虑导频环节。"
+  },
+  "JEPA-Inspired Latent Field Prediction for Sparse-Pilot MIMO-OFDM Channel Reconstruction": {
+    "title_zh": "基于联合嵌入预测的隐场建模：稀疏导频下的 MIMO-OFDM 信道重建",
+    "summary_zh": "作者用潜在预测模型学习无线传播场先验，在射线追踪实验中比较该先验、仅用导频及直接重建方案的 NMSE。"
+  },
+  "In-Context Learning for MIMO Turbo Receivers": {
+    "title_zh": "面向 MIMO Turbo 接收机的上下文学习",
+    "summary_zh": "EXT-ICLNet 将导频作为上下文，估计符号外信息后验分布。论文在量化前端 MIMO 设置下与显式 CSI 估计和期望传播检测进行比较。"
+  },
+  "RAG-CSI: Global Local Retrieval via Joint State and Dynamics Matching for CSI Prediction": {
+    "title_zh": "RAG-CSI：通过状态与动态联合匹配的全局和局部 CSI 检索预测",
+    "summary_zh": "方法从跨场景和当前服务场景建立历史 CSI 库，再匹配信道状态、幅度及相位变化，为 Transformer 预测提供相近序列。"
+  },
+  "Reduced-Feedback Hybrid Precoding for Wideband mmWave MIMO-OFDM Systems via Hierarchical Interpolation": {
+    "title_zh": "宽带毫米波 MIMO-OFDM 的分层插值低反馈混合预编码",
+    "summary_zh": "数字预编码端使用共享量化码本，并以二分式插值定位相邻导频子载波之间的码字切换点，以减少搜索与反馈。"
+  },
+  "Synergizing Wireless Foundation Models and LLMs: A Multi-Task Framework for MA Systems": {
+    "title_zh": "无线基础模型与大语言模型协同的可移动天线多任务框架",
+    "summary_zh": "作者将针对可移动天线信道适配的 ExtLWM 接入语言模型，将离散天线选址写成顺序决策问题并以组相对策略优化训练。"
+  },
+  "Structured Time-Frequency Representation for Channel Prediction": {
+    "title_zh": "用于信道预测的结构化时频表示",
+    "summary_zh": "FAR-CSI 在同时刻画时间和工作频段的位置空间中区分历史上行观测与目标下行信道，以处理 FDD 时间外推和跨频段推断。"
+  },
+  "Cross-Band Movable-Antenna Communications under Frequency-Dependent Multipath": {
+    "title_zh": "频率相关多径下的跨频段可移动天线通信",
+    "summary_zh": "作者建模共享几何但具有频段相关功率与相位的多径信道，并联合优化用户频段分配、天线位置与预编码以提高和速率。"
+  },
+  "Impact of Synchronization Offsets and CSI Feedback Delays on Coherent Joint Transmission in Distributed MIMO-OFDM": {
+    "title_zh": "同步偏差与 CSI 反馈时延对分布式 MIMO-OFDM 相干联合传输的影响",
+    "summary_zh": "文章分析不同步与过时 CSI 如何影响相干联合传输的频谱效率，并通过数值结果评估定时抖动和载频偏差容限。"
+  },
+  "TensorPool: A 3D-Stacked 8.4TFLOPS/4.3W Many-Core Domain-Specific Processor for AI-Native Radio Access Networks": {
+    "title_zh": "TensorPool：面向 AI 原生无线接入网的三维堆叠 8.4 TFLOPS、4.3 W 众核专用处理器",
+    "summary_zh": "芯片结合可编程 RISC-V 核、半精度张量引擎和共享本地存储，并比较三维堆叠与二维实现的占用面积。"
+  },
+  "RIS Configuration with Low-Overhead Measurements via Physics-Guided Neural Networks": {
+    "title_zh": "基于物理引导神经网络的低测量开销 RIS 配置",
+    "summary_zh": "作者用参数化物理引导网络从接收信号强度测量估计信道，利用仿真和硬件实验评估达到给定接收信噪比所需的测量次数。"
+  },
+  "When Every Bit Counts in Quantized Beamforming: From CSI Feedback to Low-Resolution Hardware": {
+    "title_zh": "量化波束成形中的每一比特：从 CSI 反馈到低分辨率硬件",
+    "summary_zh": "文章回顾码本式 CSI 反馈、量化感知波束成形以及低分辨率转换器和混合阵列，用数值示例说明量化成为瓶颈的条件。"
+  },
+  "Physics-Driven Framework for QoS-Constrained Satellite System with Non-Linear PA Distortion": {
+    "title_zh": "面向非线性功放失真与服务质量约束的卫星系统物理驱动框架",
+    "summary_zh": "自监督图学习直接优化感知功放失真的下行 MISO 预编码，在满足用户服务质量时降低非线性功放功耗。"
+  },
+  "Holographic Beamforming for Range-Doppler Sidelobe Suppression in OFDM-ISAC": {
+    "title_zh": "面向 OFDM 通感一体化距离–多普勒旁瓣抑制的全息波束成形",
+    "summary_zh": "作者在目标照射和通信约束下联合优化数字馈源预编码及全息表面幅度，以降低随机通信符号造成的距离–多普勒旁瓣。"
+  },
+  "Joint Probabilistic Shaping and Symbol-Level Precoding for Covert LEO Satellite Downlinks": {
+    "title_zh": "面向低轨卫星隐蔽下行的联合概率整形与符号级预编码",
+    "summary_zh": "论文研究多用户符号组合概率与预编码的联合设计，并分析接收位置不确定时不同传输方案的统计可区分程度。"
+  },
+  "Temporal vs Spectral Resolution in CSI Reporting for Wi-Fi ISAC": {
+    "title_zh": "Wi-Fi 通感一体化 CSI 上报中的时间分辨率与频谱分辨率",
+    "summary_zh": "作者在相同报告速率和尺寸下比较周期或阈值触发上报，以及频域抽取与分组平均，评估人体活动识别精度和通信资源占用。"
+  },
+  "AWM: An All-in-One Wireless Foundation Model for Multi-User Channel Acquisition and Localization Without Downstream Tuning": {
+    "title_zh": "AWM：无需下游微调的多用户信道获取与定位一体化无线基础模型",
+    "summary_zh": "作者将位置和不同频率的 CSI 视为同一链路的多种观测，研究联合学习如何改善跨任务知识共享与未见场景泛化。"
+  },
+  "LWMa: Distributed Deployment of an Angle-Delay-Domain Wireless Foundation Model for Multiple Tasks": {
+    "title_zh": "LWMa：多任务角度–时延域无线基础模型的分布式部署",
+    "summary_zh": "LWMa 在分布式框架中共享角度–时延域表示，评估有限反馈条件下的信道重建效果和多任务部署复杂度。"
+  },
+  "A Wireless World Model for AI-Native 6G Networks": {
+    "title_zh": "面向 AI 原生 6G 网络的无线世界模型",
+    "summary_zh": "模型结合三维几何和信号动态，利用多模态输入预测无线信道的时空演化。"
+  },
+  "Concealed Handgun Detection using WiFi Signals": {
+    "title_zh": "使用 Wi-Fi 信号检测隐蔽携带的手枪",
+    "summary_zh": "文章评估从无线 CSI 辅助识别隐蔽物体的可行性，并建立配对的 Wi-Fi 信号与图像数据集。研究任务属于无线感知。"
+  },
+  "Learned Score-Based Turbo Message Passing for Channel Recovery From Spatially Compressed Measurements": {
+    "title_zh": "从空间压缩观测恢复信道的学习式得分函数 Turbo 消息传递",
+    "summary_zh": "L-STMP 面向极强空间压缩的上行混合波束成形信道恢复，并引入 PMI 辅助波束选择以保留主要信道分量。"
+  },
+  "SSB-Based Sensing-Assisted Robust Beamforming for High-Mobility UAV Communications in LAWN": {
+    "title_zh": "低空无线网络中面向高速无人机通信的 SSB 感知辅助鲁棒波束成形",
+    "summary_zh": "作者以同步信号块感知估计移动状态，再考虑状态不确定性进行预测波束成形，评估高速移动时的频谱效率与链路稳定性。"
+  },
+  "Eunoia: Toward Application-Transparent, Scalable GPU Sharing in AI-RAN": {
+    "title_zh": "Eunoia：对应用透明、可扩展的 AI-RAN GPU 共享",
+    "summary_zh": "Eunoia 以无线时隙为粒度实时调度 GPU，在实际 5G 专网和仿真多小区网络上同时考察上行时延与 AI 工作负载表现。"
+  },
+  "UL-Assisted Parametric CSI Feedback and Prediction for FDD Systems": {
+    "title_zh": "FDD 系统中上行辅助的参数化 CSI 反馈与预测",
+    "summary_zh": "作者针对时变多用户 FDD 链路设计上行辅助参数反馈，并在 Sionna 射线追踪数据上比较不同信噪比和预测时域下的效果。"
+  },
+  "Tri-Hybrid SWIPT with Reconfigurable Parasitic Antennas": {
+    "title_zh": "采用可重构寄生天线的三重混合无线信息与能量同传",
+    "summary_zh": "方案在数字和模拟层之外加入考虑互耦的天线域预编码，结合寄生负载优化、SVD 和部分零迫设计信息与能量传输。"
+  },
+  "Stacked Intelligent Metasurface-Based MultiModal Feature Fusion for Collaborative Inference in Edge Networks": {
+    "title_zh": "基于堆叠智能超表面的边缘协同推理多模态特征融合",
+    "summary_zh": "作者将 CSI 输入适配器，并以混合波束成形网络结合模型驱动预均衡与数据驱动学习，评估异构信道下的推理准确率及能量开销。"
+  },
+  "JEPA-kMMVAE: CSI Prediction for Time-Varying Wireless Channels": {
+    "title_zh": "JEPA-kMMVAE：时变无线信道的 CSI 预测",
+    "summary_zh": "框架将联合嵌入预测与带记忆的马尔可夫变分自编码器结合，比较直接预测和残差修正在不同观测噪声下的表现。"
+  },
+  "Tri-Hybrid Cell-Free Massive MIMO Systems": {
+    "title_zh": "三重混合无小区大规模 MIMO 系统",
+    "summary_zh": "作者在逐接入点功率与前传约束下，联合优化数字、模拟、电磁三级预编码及发射功率，并分析射频链和接入点数量对全局能效的影响。"
+  },
+  "Geometry-Informed Neural Network for Pilot-Limited Channel Estimation via Sensing from Uplink Traffic": {
+    "title_zh": "利用上行业务感知的几何引导神经网络低导频信道估计",
+    "summary_zh": "TRACE 从已有上行业务构造几何先验，供导频受限时的信道估计使用，减少为获得先验而进行的独立探测。"
+  },
+  "Mutual-Coupling-Aware Electromagnetic and Signal Processing Co-Design for Pixel Antenna Arrays": {
+    "title_zh": "考虑互耦的像素天线阵列电磁与信号处理协同设计",
+    "summary_zh": "作者利用阻抗矩阵及全阵列开路远场响应刻画开关状态与互耦，再联合优化像素天线开关状态和下行发射预编码。"
+  },
+  "Joint EM-BB Beamforming Design for ISAC Systems With Reconfigurable Antenna Arrays": {
+    "title_zh": "采用可重构天线阵列的通感一体化电磁域–基带域联合波束成形",
+    "summary_zh": "方案交替更新电磁开关、基带预编码器和感知合并器，比较固定贴片与重构阵列的感知信噪比和目标角度鲁棒性。"
+  },
+  "Agentic Semantic Sensing for Resource-Adaptive AI-RAN": {
+    "title_zh": "面向资源自适应 AI-RAN 的智能体语义感知",
+    "summary_zh": "Agentic SemS 在满足通信可行性的配置范围内闭环调整感知策略，研究如何让感知任务适应接入网的资源条件。"
+  },
+  "Joint Beamforming for Continuous Transmissive RIS-Enabled Multiuser Communications": {
+    "title_zh": "连续透射式 RIS 多用户通信的联合波束成形",
+    "summary_zh": "作者在球面波和有限多径模型下交替更新基站预编码器与连续表面相位，分析连续相位控制和有效接收面积的作用。"
+  },
+  "Conformal Risk Control for Multiuser Beamforming": {
+    "title_zh": "多用户波束成形的保形风险控制",
+    "summary_zh": "CRCBeam 利用估计信道与真实信道组成的校准样本设置 SINR 裕量，再结合最小功率波束成形处理不完美 CSI。"
+  },
+  "LatentWave: JEPA Pretraining for Wireless Foundation Models": {
+    "title_zh": "LatentWave：面向无线基础模型的 JEPA 预训练",
+    "summary_zh": "模型用多类频谱图和 CSI 做联合嵌入预测预训练，并通过随机通道采样处理可变天线数。作者在分类、定位和波束预测等任务评估迁移。"
+  },
+  "Scaling of Wireless Foundation Models via Representation Diversity and Multi-Branch Architectures": {
+    "title_zh": "借助表示多样性与多分支架构扩展无线基础模型",
+    "summary_zh": "作者先融合重建、预测与对比学习编码器的冻结表示，再以共享主干和目标专属分支控制参数规模，研究不同训练目标的互补性。"
+  },
+  "Quantized Transformers for Massive MIMO Precoding with Automatic Resolution Tuning": {
+    "title_zh": "具有自动分辨率调节能力的大规模 MIMO 量化 Transformer 预编码",
+    "summary_zh": "作者将可微精度学习与神经架构搜索用于 Transformer 预编码，比较网络尺寸及初始化方式对量化精度与能效的影响。"
+  },
+  "Rate Loss Analysis for Multiple-Antenna NOMA with Limited Feedback": {
+    "title_zh": "有限反馈多天线 NOMA 系统的速率损失分析",
+    "summary_zh": "研究给出有限反馈引起的速率损失上界，并以数值实验观察反馈位数增加时和速率接近完整 CSI 参考值的趋势。"
+  },
+  "Cooperative Dynamic Spectrum Access for Cell-Free MISO Networks Using Spectrum Consumption Models": {
+    "title_zh": "基于频谱使用模型的无小区 MISO 协作动态频谱接入",
+    "summary_zh": "作者将辐射方向图纳入设计变量，联合选择预编码、功率与频谱分配，并在仓储室内场景中分析空间复用。"
+  },
+  "Robust Resource Management for SAGIN using DNN-Driven Channel Uncertainty Learning": {
+    "title_zh": "基于深度神经网络学习信道不确定性的空天地一体化网络鲁棒资源管理",
+    "summary_zh": "网络学习 CSI 的非对称不确定集合，再通过鲁棒优化联合调整资源和波束，在给定中断概率与服务质量要求下减少总发射功率。"
+  },
+  "Integrated Sensing and Communications: A Tutorial on Mathematical Foundations, Signal Processing and System Design for 6G": {
+    "title_zh": "通感一体化教程：面向 6G 的数学基础、信号处理与系统设计",
+    "summary_zh": "教程从基带模型出发，介绍检测估计、容量和多用户预编码，再讨论克拉美罗界与速率的权衡、波形设计和发射波束优化。"
+  },
+  "Communication-Centric Symbol-Level Precoding for Fronthaul-Limited Networked ISAC": {
+    "title_zh": "前传受限网络化通感一体化中的通信导向符号级预编码",
+    "summary_zh": "作者把前传压缩要求与实际符号块能量关联，建立感知导向联合优化，并在前传约束下与线性波束成形比较感知表现。"
+  },
+  "Secure Near-Field ISAC with Pinching-Antenna Systems: Exploiting Constructive-Destructive Interference": {
+    "title_zh": "夹持天线系统的安全近场通感一体化：利用建设性与破坏性干扰",
+    "summary_zh": "作者联合设计符号级预编码和收发天线位置，研究未知反射系数下的定位误差下界及其与照射和接收几何的关系。"
+  },
+  "Enormous Fluid Antenna Systems (E-FAS): Channel Estimation": {
+    "title_zh": "超大规模流体天线系统：信道估计",
+    "summary_zh": "论文推导等效信道 MMSE 估计与误差的统计量，把训练开销纳入单用户和多用户分析，并研究估计误差对零迫预编码的限制。"
+  },
+  "Enormous Fluid Antenna Systems (E-FAS) for Multiuser MIMO: Channel Modeling and Analysis": {
+    "title_zh": "面向多用户 MIMO 的超大规模流体天线系统：信道建模与分析",
+    "summary_zh": "作者将表面阻抗传播模型和小尺度衰落结合，研究表面波衰减与连接损耗如何影响等效信道功率、容量和中断概率。"
+  },
+  "Toward Reliable and Accurate Predictive ISAC in Mobile mmWave Networks": {
+    "title_zh": "面向移动毫米波网络的可靠高精度预测式通感一体化",
+    "summary_zh": "作者根据目标感知参数预测直达及可检测反射路径，构造部分 CSI 并优化波束，以减少显式 CSI 获取和反馈开销。"
+  },
+  "A Particle-Swarm-Assisted Gradient Meta-Learning Algorithm for Joint Transmit Precoding and STAR-RIS Coefficient Optimization": {
+    "title_zh": "基于粒子群辅助梯度元学习的发射预编码与 STAR-RIS 系数联合优化",
+    "summary_zh": "作者使用粒子群辅助梯度元学习求解预编码和表面系数的非凸联合设计，并以加权和速率与交替优化及随机相位方案比较。"
+  },
+  "Low-Rank Prior-Guided Rank-One Sensing for Efficient CSI Feedback": {
+    "title_zh": "利用低秩先验引导秩一感知的高效 CSI 反馈",
+    "summary_zh": "LRP 在终端学习秩一测量，在基站直接合成信道；DCRNetV2 加入门控空洞卷积残差路径，以补偿有限秩近似误差。"
+  },
+  "Hamiltonian Monte Carlo for Vector Perturbation Precoding in MU-MIMO via Continuous Relaxation": {
+    "title_zh": "通过连续松弛与哈密顿蒙特卡洛实现 MU-MIMO 矢量扰动预编码",
+    "summary_zh": "方法将预编码中的离散整数扰动近似为连续混合分布，以基于梯度的哈密顿蒙特卡洛加速搜索，并分析复杂度。"
+  },
+  "Digital Twin Enhanced Channel Twin for AI-Native CSI Inference: Generalizability and Scalability": {
+    "title_zh": "数字孪生增强的信道孪生：面向 AI 原生 CSI 推断的泛化与可扩展性",
+    "summary_zh": "系统在稀疏时间锚点计算高精度 CSI，再以 Transformer 推断其余符号，并研究校准后的射线追踪模型向新环境的迁移。"
+  },
+  "Logit-Aware MIMO AirComp for Distributed Mixture-of-Experts LLM Inference over Wireless Edge Networks": {
+    "title_zh": "面向无线边缘分布式混合专家大模型推理的 logit 感知 MIMO 空中计算",
+    "summary_zh": "作者根据输出 logit 的敏感性确定分块权重，联合调整接收合并器和各基站预编码器，分析聚合误差对模型决策的影响。"
+  },
+  "Vision-Wireless Fusion for Multi-User Localization: A Cross-Modal Transformer Approach": {
+    "title_zh": "多用户定位的视觉–无线融合：跨模态 Transformer 方法",
+    "summary_zh": "框架将视觉观测与按导频索引的 CSI 结合，用跨模态 Transformer 对多个用户进行定位。"
+  },
+  "GNN-Based Global CSI Reconstruction for Fronthaul-Limited Distributed MIMO Systems": {
+    "title_zh": "面向前传受限分布式 MIMO 的图神经网络全局 CSI 重建",
+    "summary_zh": "作者将图网络重建与任务驱动天线选择结合，以降低前传和导频开销，并评估由局部测量恢复全局 CSI 的准确性。"
+  },
+  "Semantic CSI Feedback for Beam Selection: When Task-Aware Embeddings from Sparse Pilots Outperform Full-Bandwidth Reconstruction": {
+    "title_zh": "面向波束选择的语义 CSI 反馈：稀疏导频任务嵌入何时优于全带宽重建",
+    "summary_zh": "终端根据稀疏 CSI-RS 发送面向波束选择的低维嵌入，作者将其与 CsiNet 等重建导向方案在不同输入域和观测条件下比较。"
+  },
+  "Symbol-Level Precoding for Continuous-Aperture ISAC Systems": {
+    "title_zh": "连续孔径通感一体化系统的符号级预编码",
+    "summary_zh": "作者证明最优电流分布位于由通信与感知电磁响应张成的有限维子空间，以此简化连续孔径预编码优化。"
+  },
+  "Channel Estimation in MIMO Systems Aided by Microwave Linear Analog Computers (MiLACs)": {
+    "title_zh": "采用微波线性模拟计算机的 MIMO 系统信道估计",
+    "summary_zh": "作者设计无损互易模拟网络的训练预编码和合并器，使最小二乘与 MMSE 估计在模拟域完成，数字端仅做缩放。"
+  },
+  "Antenna Coding and Digital Precoding for Limited Feedback MIMO Systems Using Pixel Antennas": {
+    "title_zh": "使用像素天线的有限反馈 MIMO 天线编码与数字预编码",
+    "summary_zh": "系统以预定义码本及索引反馈配置天线编码器和数字预编码器。作者推导实际功率约束下的数字解，并提出离线码本构造算法。"
+  },
+  "One-Step Generative CSI Prediction": {
+    "title_zh": "单步生成式 CSI 预测",
+    "summary_zh": "作者从具有信道信息的初始估计启动 MeanFlow 生成过程，与扩散预测比较点估计精度和预测分布校准表现。"
+  },
+  "Distribution-Aware GMD Transceiver Design for Probabilistic Shaping in MIMO": {
+    "title_zh": "面向 MIMO 概率整形的分布感知几何均值分解收发机设计",
+    "summary_zh": "作者利用整形星座先验构建贝叶斯几何均值分解预编码和 MAP-VBLAST 检测，并提出码字到空间层的映射策略。"
+  },
+  "CoFi-CLM: A Coarse-to-Fine Channel Language Model for Finite-Bit CSI Feedback": {
+    "title_zh": "CoFi-CLM：用于有限比特 CSI 反馈的由粗到细信道语言模型",
+    "summary_zh": "基站端模型学习粗粒度和细粒度 CSI 表示之间的依赖，并在不同反馈预算、已见与未见场景下评估恢复能力。"
+  },
+  "Quantization Limitations of Leakage Suppression in Self-Calibrating Monostatic Integrated Sensing and Communication MIMO Systems": {
+    "title_zh": "自校准单站通感一体化 MIMO 系统中泄漏抑制的量化限制",
+    "summary_zh": "作者推导量化噪声影响数字联合泄漏估计和抑制预编码的闭式表达，解释实际收发链中泄漏抑制性能下降的原因。"
+  },
+  "Mobility- and Feedback-Aware Multi-Level Conflict-Triggered Hybrid Beamforming for Multi-User mmWave UAV Systems": {
+    "title_zh": "毫米波多用户无人机系统中感知移动与反馈的多级冲突触发混合波束成形",
+    "summary_zh": "MLR-TG 按移动和反馈情况触发多级细化，目标是在维持鲁棒性的同时减少持续执行候选波束搜索的开销。"
+  },
+  "Adaptive 3D-RoPE: Physics-Aligned Rotary Positional Encoding for Wireless Foundation Models": {
+    "title_zh": "Adaptive 3D-RoPE：面向无线基础模型的物理对齐旋转位置编码",
+    "summary_zh": "作者根据信道即时相干特性动态调整三维旋转位置嵌入，使基础模型的位置表示适配不同 CSI 的相关结构。"
+  },
+  "Baseband-Efficient WMMSE Precoding: From a Signal Weighting Cost Perspective": {
+    "title_zh": "基带高效的 WMMSE 预编码：从信号加权成本出发",
+    "summary_zh": "作者提出共享支撑和各用户独立支撑的行稀疏预编码结构，在尽量维持和速率的同时减少全数字基带加权所需乘法次数。"
+  },
+  "Time-Aware Attention and Feature Adaptive Gate Enhanced Transformer for CSI Stock Price Prediction": {
+    "title_zh": "面向 CSI 股价预测的时间感知注意力与特征自适应门控增强 Transformer",
+    "summary_zh": "据题录判读，CSI 在本文中涉及股票价格预测，研究场景为金融时间序列。"
+  },
+  "Design of an Energy-Efficient Hybrid Neural Network for Beamspace Channel Estimation in 5G Massive MIMO with Metallic Lens Antennas": {
+    "title_zh": "面向金属透镜天线 5G 大规模 MIMO 波束域信道估计的节能混合神经网络",
+    "summary_zh": "作者展开 ISTA 并学习测量矩阵及阈值，利用结构化剪枝与 4 比特量化减少推理乘加次数。"
+  },
+  "Hybrid CNN-Transformer for Multi-Band THz MIMO Antenna Optimization: 6G Deep Learning": {
+    "title_zh": "面向多频段太赫兹 MIMO 天线优化的混合 CNN–Transformer：6G 深度学习",
+    "summary_zh": "据题录判读，文章将卷积网络与 Transformer 用于多频段太赫兹 MIMO 天线优化。目标函数和实验设置待核实。"
+  },
+  "Temporal-Aware Selective Feature Transformation, Convolutional Neural Networks and Long Short-Term Memory for Antenna Selection and Hybrid Beamforming in Time-Varying mmWave MIMO Systems": {
+    "title_zh": "时变毫米波 MIMO 的天线选择与混合波束成形：时间感知选择性特征变换、CNN 与 LSTM",
+    "summary_zh": "据题录判读，文章关注时变信道的时间特征，研究神经网络辅助的天线选择和混合波束成形。"
+  },
+  "An IoT-Enabled Deep Learning-Based MIMO-OFDM Scheme for Optical Camera Communication in Mobile Environments": {
+    "title_zh": "移动场景光学相机通信中面向物联网的深度学习 MIMO-OFDM 方案",
+    "summary_zh": "作者用相机接收光信号，以深度学习识别移动条件下的 LED，在实际实验中评估 MIMO-OFDM 链路的传输距离与误码。"
+  },
+  "Successive Port Selection for FAS-Assisted MU-MISO Downlink With Linear Precoding": {
+    "title_zh": "采用线性预编码的流体天线辅助 MU-MISO 下行顺序端口选择",
+    "summary_zh": "据题录判读，文章在多用户下行和线性预编码条件下研究流体天线端口的顺序选择。"
+  },
+  "Learning-Based Symbol-Level Precoding for Flexible Tradeoffs in MIMO-ISAC Systems": {
+    "title_zh": "面向 MIMO 通感一体化系统灵活权衡的学习式符号级预编码",
+    "summary_zh": "据题录判读，文章利用学习式符号级预编码调节 MIMO 感知与通信的权衡。具体约束与对照待核实。"
+  },
+  "Joint Impact of Phase Quantization and Phase Error on Hybrid Beamforming for Massive MIMO": {
+    "title_zh": "相位量化与相位误差对大规模 MIMO 混合波束成形的联合影响",
+    "summary_zh": "据题录判读，作者考察两种射频相位非理想因素同时存在时的混合波束成形表现。"
+  },
+  "Symbol rotation-enabled precoding for power efficient MU-MIMO backscatter RFID systems": {
+    "title_zh": "面向高能效 MU-MIMO 反向散射 RFID 系统的符号旋转辅助预编码",
+    "summary_zh": "据题录判读，文章利用符号旋转设计多用户反向散射预编码，关注 RFID 系统功率效率。"
+  },
+  "MaIC-Net: Learnale weight scabling and complexity scalable deep neural network for massive mimo detection": {
+    "title_zh": "MaIC-Net：大规模 MIMO 检测的可学习权重缩放与复杂度可调深度网络",
+    "summary_zh": "据题录判读，文章讨论 MIMO 接收检测中的可学习权重和复杂度调整；英文题录存在拼写问题。"
+  },
+  "Energy-efficient hybrid beamforming for near-field MIMO communication systems": {
+    "title_zh": "近场 MIMO 通信系统的节能混合波束成形",
+    "summary_zh": "据题录判读，作者以近场 MIMO 链路为对象研究混合波束成形的能效。硬件模型和能效定义待核实。"
+  },
+  "Quantum-inspired ultra-massive THz MIMO sparse subarray hybrid beamforming": {
+    "title_zh": "太赫兹超大规模 MIMO 稀疏子阵的量子启发式混合波束成形",
+    "summary_zh": "据题录判读，文章将量子启发式设计用于稀疏子阵的混合波束成形。求解过程与量化收益待核实。"
+  },
+  "Structured Interference Mitigation for Deep Learning-Based Channel Estimation in 5G NR MIMO-OFDM Systems": {
+    "title_zh": "5G NR MIMO-OFDM 深度学习信道估计中的结构化干扰抑制",
+    "summary_zh": "据题录判读，文章研究结构化干扰条件下的信道估计，场景为 5G NR MIMO-OFDM。"
+  },
+  "Lightweight Gait-Based Person Identification via Transmit-Channel Differential Encoding with MIMO Millimeter-Wave Radar": {
+    "title_zh": "利用多发射通道差分编码的 MIMO 毫米波雷达轻量步态身份识别",
+    "summary_zh": "方法结合差分编码、强度校正和卷积循环网络，用雷达步态序列评估身份识别，侧重感知任务。"
+  },
+  "MIMO-Aware Patching Transformer With Spatial--Spectral Encoding for Hybrid-Field Channel Estimation in XL-MIMO Systems": {
+    "title_zh": "用于 XL-MIMO 混合场信道估计的 MIMO 感知分块与空谱编码 Transformer",
+    "summary_zh": "据题录判读，文章面向混合场 XL-MIMO，研究带空间和频谱编码的 Transformer 信道估计。"
+  },
+  "Joint Optimization of Pilot Length, Pilot Assignment, and Power Allocation for Cell-Free MIMO Systems With Graph Neural Networks": {
+    "title_zh": "通过图神经网络联合优化无小区 MIMO 的导频长度、导频分配与功率分配",
+    "summary_zh": "据题录判读，文章把三类训练和传输资源纳入图网络联合设计。训练标签与目标函数待核实。"
+  },
+  "Rethinking deep learning in MIMO systems: from capability analyses to design principles": {
+    "title_zh": "重新审视 MIMO 系统中的深度学习：从能力分析到设计原则",
+    "summary_zh": "据题录判读，文章讨论深度学习在 MIMO 系统中的能力分析与模型设计。具体分析范围待核实。"
+  },
+  "Communication in a Fractional World: MIMO MC-OTFS Precoder Prediction": {
+    "title_zh": "分数域通信：MIMO MC-OTFS 预编码器预测",
+    "summary_zh": "据题录判读，文章研究 MC-OTFS 多天线系统的预编码器预测。采用的信道假设和预测模型待核实。"
+  },
+  "Indoor Visible Light Integrated Sensing and Communications: MIMO Beamforming Designs": {
+    "title_zh": "室内可见光通感一体化：MIMO 波束成形设计",
+    "summary_zh": "据题录判读，作者研究室内可见光系统中的多天线波束成形以兼顾感知与通信。"
+  },
+  "Enhanced ADMM-Net: A Deep Learning Framework for Robust and Low-Complexity MIMO Signal Detection": {
+    "title_zh": "增强型 ADMM-Net：用于鲁棒低复杂度 MIMO 信号检测的深度学习框架",
+    "summary_zh": "据题录判读，文章以 ADMM-Net 为基础处理 MIMO 接收检测，关注鲁棒性与计算复杂度。"
+  },
+  "ASC-Net: Deep Learning for Downlink Control Information Compression": {
+    "title_zh": "ASC-Net：面向下行控制信息压缩的深度学习方法",
+    "summary_zh": "据题录判读，文章针对下行控制信息进行压缩，所用信令格式、压缩率和重建指标待核实。"
+  },
+  "A Hybrid Procedural Modeling and 3D Gaussian Splatting Framework for High-Fidelity Electromagnetic Scene Reconstruction and Fast CSI Prediction": {
+    "title_zh": "面向高保真电磁场景重建与快速 CSI 预测的程序化建模和三维高斯泼溅融合框架",
+    "summary_zh": "据题录判读，方法将程序化场景建模与三维高斯泼溅结合，用于电磁环境重建和 CSI 预测。"
+  },
+  "Variable-Length Finite-Rate CSI Feedback With Generative Priors": {
+    "title_zh": "采用生成式先验的可变长有限速率 CSI 反馈",
+    "summary_zh": "据题录判读，作者在有限反馈速率下研究可变长编码和生成式先验，具体先验模型及反馈开销待核实。"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schedule": {"weekday": 5, "hour": 9, "minute": 0, "timezone": "Asia/Shanghai"},
+  "first_days": 90,
+  "overlap_days": 14,
+  "max_pages": 3,
+  "page_size": 80,
+  "request_budget": 280,
+  "analysis_budget": 8,
+  "cache_hours": 12,
+  "sources": ["arxiv", "crossref"],
+  "queries": ["CSI feedback", "MIMO precoding", "Type II codebook", "CSI compression", "CSI prediction", "AI-native MIMO", "wireless foundation model", "AI-RAN", "near-field precoding", "hybrid precoding", "limited feedback", "wireless graph neural networks"],
+  "standards": [{"name":"3GPP TS 38.214 · NR 物理层数据过程与 CSI 码本", "url":"https://www.3gpp.org/dynareport/38214.htm"},{"name":"3GPP 版本与工作计划", "url":"https://www.3gpp.org/specifications-technologies/releases"}]
+}
