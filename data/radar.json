@@ -332,6 +332,61 @@
     }
    ],
    "archive": "2026-W51 研究周报\n首次入库 24 篇，版本或发表状态变化 3 篇。\n本周方法：Transformer、深度学习、混合预编码、码本设计、迭代优化\n本周暂无重要研究更新\nBaseline 更新\nPerformance Optimization of 5G Networks with Massive MIMO using AI — 摘要提及 ZERO-FORCING、ZF\nHardware-Efficient Secure Hybrid Beamforming in Cell-Free mmWave Massive MIMO — 摘要提及 MMSE"
+  },
+  {
+   "week": "2026-W52",
+   "added": [
+    "0910ef0afbf87a38dd",
+    "175002071e386bb5d0",
+    "1ba52db11edea8fab3",
+    "2770b4f3be5e84e7ac",
+    "27878e77127e9cac18",
+    "3074490d9040e67f9a",
+    "3676bb3c4d2fbfe8c5",
+    "3bc6bac14c3f6ed47c",
+    "547c697e78eb051c0e",
+    "6bb4fdb3c65d931cff",
+    "72b659dfa566ed1be7",
+    "793942e6d07886549c",
+    "82510d2e3b0d1a2280",
+    "945fc31d0e3f2f644d",
+    "9923b260817d55bdb3",
+    "9983a5bb38b2641dd4",
+    "ad689d2cb2a793acc2",
+    "c6b309fb78f56389bd",
+    "ea23383decad88b506",
+    "f5d12382f8929c22ee",
+    "fa528f0b010dd0815b"
+   ],
+   "revised": [
+    "69a7ed960b64e10aec",
+    "e96692a805d586c437"
+   ],
+   "runs": [
+    {
+     "at": "2026-12-25T15:18:48.191558+08:00",
+     "window": [
+      "2026-12-12",
+      "2026-12-25"
+     ],
+     "mode": "检索更新",
+     "added": 21,
+     "notes": [
+      "Crossref 分页上限 · CSI feedback",
+      "Crossref 分页上限 · Type II codebook",
+      "Crossref 分页上限 · CSI compression",
+      "Crossref 分页上限 · CSI prediction",
+      "Crossref 分页上限 · AI-native MIMO",
+      "Crossref 分页上限 · wireless foundation model",
+      "Crossref 分页上限 · AI-RAN",
+      "Crossref 分页上限 · near-field precoding",
+      "Crossref 分页上限 · hybrid precoding",
+      "Crossref 分页上限 · limited feedback",
+      "Crossref 分页上限 · wireless graph neural networks"
+     ]
+    }
+   ],
+   "archive": "2026-W52 研究周报\n首次入库 21 篇，版本或发表状态变化 2 篇。\n本周方法：Transformer、深度学习、混合预编码、线性预编码\n本周暂无重要研究更新\nBaseline 更新\nClosed-Loop Deep Learning Framework for Channel Estimation, Tracking and Hybrid Precoding in 6G Massive MIMO-OFDM Systems — 摘要提及 MMSE、OMP、ZERO-FORCING\nSelf-Attentive Channel-Token Precoding for Multiuser Massive MIMO Downlink — 摘要提及 WEIGHTED MINIMUM MEAN-SQUARE ERROR、WMMSE"
   }
  ],
  "schema": 1,
@@ -343,7 +398,6 @@
     "Md. Selim Hossain"
    ],
    "institutions": [
-    "Rajshahi University of Engineering & Technology",
     "Rajshahi University of Engineering & Technology"
    ],
    "doi": "10.1109/marscon68779.2026.11824286",
@@ -1894,6 +1948,112 @@
    ]
   },
   {
+   "title": "A Review of Wavelet Transform, Deep Learning and Grey Wolf Optimization Techniques for Adaptive 6G MIMO-OFDM Systems",
+   "authors": [
+    "Vikas Singh"
+   ],
+   "institutions": [],
+   "doi": "10.36948/ijfmr.2026.v08i06.94699",
+   "abstract": "Fourier-based MIMO-OFDM is the core of 4G and 5G links, but its cyclic prefix and fixed time–frequency resolution limit efficiency and robustness in fast-varying 6G channels. This paper reviews methods that replace or supplement the Fourier transceiver, taking a Discrete Wavelet Transform (DWT) MIMO-OFDM study as the base. Forty-five references, 43 of them IEEE journal papers from 2020–2026, are organised into seven groups: Wavelet Multicarrier Modulation, Classical Receivers and Guard Design, CNN Channel Estimation, Attention-Based Estimation, Learning-Based MIMO Detection, Grey Wolf Optimization (GWO) and Related Metaheuristics, and Competing 6G Waveforms. The groups are compared qualitatively and mathematically, using a unified signal model, closed-form cost, overhead, diversity, error and interference expressions, and a weighted multi-criteria score. Removing the cyclic prefix raises throughput by 1 + Ncp/N and explains about 1 dB of the 3–4 dB DWT gain; the DWT is cheaper than the FFT only for filter lengths below log2N/2; learned estimators and detectors approach LMMSE and ML accuracy at polynomial cost but generalise poorly; and GWO spends only about 15% of its moves on exploration. Published wavelet MIMO-OFDM work still uses a fixed basis without learned estimation, and directions for an adaptive GWO-tuned DWT receiver with CNN and Transformer processing are outlined.",
+   "venue": "International Journal For Multidisciplinary Research",
+   "first_date": "2026-12-20",
+   "published_date": "2026-12-20",
+   "indexed_date": "2026-12-21",
+   "status": "正式发表",
+   "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.94699",
+   "sources": [
+    "https://api.crossref.org/works/10.36948/ijfmr.2026.v08i06.94699",
+    "https://doi.org/10.36948/ijfmr.2026.v08i06.94699"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "0910ef0afbf87a38dd",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 AI for Wireless 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 deep learning"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 4,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 5,
+     "reason": "实验描述 False；比较表述 True；指标数值 True；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 5,
+     "reason": "International Journal For Multidisciplinary Research"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 41,
+   "grade": "C",
+   "tags": [
+    "AI for Wireless"
+   ],
+   "methods": [
+    "Transformer",
+    "深度学习"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "基于摘要分析",
+   "summary_zh": "该工作涉及deep learning。题录或摘要提及的方法包括Transformer、深度学习。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.36948/ijfmr.2026.v08i06.94699",
+    "title:areviewofwavelettransformdeeplearningandgreywolfoptimizationtechniquesforadaptive6gmimoofdmsystems:singh"
+   ]
+  },
+  {
    "arxiv_id": "2612.12550",
    "title": "Task-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO",
    "title_zh": "面向 FDD 多用户 MIMO 的任务导向反馈与 3GPP 码本预编码",
@@ -2256,8 +2416,6 @@
     "Ljiljana Simić"
    ],
    "institutions": [
-    "RWTH Aachen University",
-    "RWTH Aachen University",
     "RWTH Aachen University"
    ],
    "doi": "10.1109/mobiwac71698.2026.11833532",
@@ -3632,6 +3790,112 @@
    ]
   },
   {
+   "title": "Residual-adaptive precoding for IRS-assisted massive MIMO systems with low-resolution DACs",
+   "authors": [
+    "Guodong Xue",
+    "Hui Li",
+    "Rui Liang"
+   ],
+   "institutions": [],
+   "doi": "10.1016/j.dsp.2026.106702",
+   "abstract": "",
+   "venue": "Digital Signal Processing",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-18",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1016/j.dsp.2026.106702",
+   "sources": [
+    "https://api.crossref.org/works/10.1016/j.dsp.2026.106702",
+    "https://doi.org/10.1016/j.dsp.2026.106702"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "175002071e386bb5d0",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 MIMO Precoding 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 precoding"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 0,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 5,
+     "reason": "Digital Signal Processing"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 32,
+   "grade": "C",
+   "tags": [
+    "MIMO Precoding"
+   ],
+   "methods": [],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及precoding。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1016/j.dsp.2026.106702",
+    "title:residualadaptiveprecodingforirsassistedmassivemimosystemswithlowresolutiondacs:li",
+    "title:residualadaptiveprecodingforirsassistedmassivemimosystemswithlowresolutiondacs:xue"
+   ]
+  },
+  {
    "title": "Achieving Millimeter-Level Mimo Localization with Hybrid Vision Transformers and Synthetic Images",
    "authors": [
     "Jiayun Liu",
@@ -3863,8 +4127,6 @@
     "Minoru Okada"
    ],
    "institutions": [
-    "NIT Kagawa College",
-    "NIT Kagawa College",
     "NIT Kagawa College",
     "University of Science and Technology Beijing",
     "Nara Institute of Science and Technology"
@@ -4311,6 +4573,119 @@
    ]
   },
   {
+   "title": "PEXIT-NN: Protograph LDPC Code Design with Neural Network EXIT Functions for Quantized Massive MIMO",
+   "authors": [
+    "Quy X. Pham",
+    "Phong N. Dao",
+    "Hung N. Dang"
+   ],
+   "institutions": [
+    "Posts and Telecommunications Institute of Technology (PTIT)",
+    "Posts and Telecommunications Institute of Technology (PTIT)",
+    "Posts and Telecommunications Institute of Technology (PTIT)"
+   ],
+   "doi": "10.1109/atc72023.2026.11835147",
+   "abstract": "",
+   "venue": "2026 International Conference on Advanced Technologies for Communications (ATC)",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-24",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1109/atc72023.2026.11835147",
+   "sources": [
+    "https://api.crossref.org/works/10.1109/atc72023.2026.11835147",
+    "https://doi.org/10.1109/atc72023.2026.11835147"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "1ba52db11edea8fab3",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "title_zh": "PEXIT-NN: 量化大规模MIMO具有神经网络功能外壳网络功能的LDPC程序设计代码设计",
+   "translation": "离线机器翻译 · 原文待核对",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 AI for Wireless 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 neural network"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 4,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 5,
+     "reason": "2026 International Conference on Advanced Technologies for Communications (ATC)"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 36,
+   "grade": "C",
+   "tags": [
+    "AI for Wireless"
+   ],
+   "methods": [
+    "深度学习"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及neural network。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1109/atc72023.2026.11835147",
+    "title:pexitnnprotographldpccodedesignwithneuralnetworkexitfunctionsforquantizedmassivemimo:dao",
+    "title:pexitnnprotographldpccodedesignwithneuralnetworkexitfunctionsforquantizedmassivemimo:pham"
+   ]
+  },
+  {
    "title": "Feedback-Free FDD Cell-Free Massive MIMO With Sparse AP Activation and Dual-Mode Precoding",
    "authors": [
     "Wei Jiang",
@@ -4557,7 +4932,7 @@
    "updated_date": null,
    "id": "1e899792d46a3081a6",
    "added_at": "2026-12-18T14:08:06.136888+08:00",
-   "summary_zh": "随着5G通信的大规模部署和对6G新兴技术的迭代研究,对超高速和超可靠无线传输的需求急剧增加,这极大地促进了大规模MIMO系统的部署。本文件总结了混合编码预编码和硬件软件共同设计核心机制的选择标准,为大规模5G商业化和前瞻性6G技术研究提供了坚实的理论基础和实际工程参考。",
+   "summary_zh": "随着5G通信的大规模部署和对6G新兴技术的迭代研究,对超高速和超可靠无线传输的需求急剧增加,这极大地促进了大规模MIMO型毫米波系统的部署。本文件概述了混合编码预编码和硬件软件共同设计核心机制的选择标准,为大规模5G商业化和前瞻性6G技术研究提供了坚实的理论基础和实际工程参考。",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -5414,6 +5789,250 @@
     "doi:10.1109/jiot.2026.3760595",
     "title:wavenumberdomaindynamichybridprecodingfornearfieldxlmimocovertcommunications:huang",
     "title:wavenumberdomaindynamichybridprecodingfornearfieldxlmimocovertcommunications:lei"
+   ]
+  },
+  {
+   "title": "Novel channel estimation framework for massive MIMO optical wireless communication network based on deep learning",
+   "authors": [
+    "Shiyam Alalmaei",
+    "Nikoly Hinov",
+    "Waleed Almuseelem",
+    "Serdar Ebad",
+    "Hugo Alberto González López",
+    "Leandro Flórez Aristizábal",
+    "Dionicio Neira-Rodado",
+    "José Escorcia-Gutierrez",
+    "Zhixiong Li",
+    "Darius Andriukaitis"
+   ],
+   "institutions": [
+    "Department of Information Technology, College of Computer and Information Sciences, Princess Nourah Bint Abdulrahman University",
+    "CoE “National Center of Mechatronics and Clean Technologies”, Technical University of Sofia",
+    "Faculty of Computer Systems and Technologies",
+    "College of Computing and Informatics, Prince Musaid bin Abdulrahman University",
+    "Islamic University Centre for scientific research, The Islamic University",
+    "School of Engineering, Institución Universitaria Antonio José Camacho",
+    "School of Engineering, Institución Universitaria Antonio José Camacho",
+    "Department of Productivity and Innovation, Universidad de la Costa, CUC",
+    "Department of Computational Science and Electronics, Universidad de la Costa, CUC",
+    "State Key Laboratory of Coastal and Offshore Engineering",
+    "Department of Electronics Engineering, Kaunas University of Technology"
+   ],
+   "doi": "10.3389/fphy.2026.2041465",
+   "abstract": "Introduction The need for high-efficiency indoor data access and high-accuracy positioning has increased with the growth of mobile Internet and industrial Internet of things (IIoT). A wireless communication technique called optical wireless communication (OWC) uses light signals to send data to the receiving device. It demonstrates a fantastic ability to communicate and illuminate at the same time. Another option for radio frequency (RF) transmission is the wide bandwidth of the visible light spectrum. A frequency spectrum between 430 THz and 790 THz corresponds to the visible light spectrum, which spans from 380 nm to 750 nm. The internet of things’ (IoT) device connectivity may be limited by the RF spectrum shortage, to which VLC may offer a viable remedy. Utilizing the benefits of visible light for illumination, communication, and location, indoor OWC based on lightemittingdiodes (LEDs) has become a viable option. Traditional methods have less accurate channel estimation due complex channel environment. Methods This paper proposes a novel framework for channel capacity enhancement and positioning based on massive MIMO technology. The main advantage of deploying massive MIMO is the priori information. The proposed framework considers the temporal variations in location and also effectively obtain the complex channel distribution characteristics, which effectively improve the adaptive and robust feature of channel location estimation. The underlying algorithm for channel and position estimation is based on long-short memory network (LSTM). Results and discussion Simulation results show that the proposed framework has superior performance as compared with existing methods.",
+   "venue": "Frontiers in Physics",
+   "first_date": "2026-12-24",
+   "published_date": "2026-12-24",
+   "indexed_date": "2026-12-24",
+   "status": "正式发表",
+   "url": "https://doi.org/10.3389/fphy.2026.2041465",
+   "sources": [
+    "https://api.crossref.org/works/10.3389/fphy.2026.2041465",
+    "https://doi.org/10.3389/fphy.2026.2041465"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "2770b4f3be5e84e7ac",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 AI for Wireless 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 deep learning"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 11,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 7,
+     "reason": "实验描述 True；比较表述 True；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 5,
+     "reason": "Frontiers in Physics"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 50,
+   "grade": "C",
+   "tags": [
+    "AI for Wireless"
+   ],
+   "methods": [
+    "深度学习"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "基于摘要分析",
+   "summary_zh": "该工作涉及deep learning。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.3389/fphy.2026.2041465",
+    "title:novelchannelestimationframeworkformassivemimoopticalwirelesscommunicationnetworkbasedondeeplearning:alalmaei",
+    "title:novelchannelestimationframeworkformassivemimoopticalwirelesscommunicationnetworkbasedondeeplearning:hinov"
+   ]
+  },
+  {
+   "title": "Self-Attentive Channel-Token Precoding for Multiuser Massive MIMO Downlink",
+   "authors": [
+    "Tarvir Anjum Aditto",
+    "Utsab Saha",
+    "Yue Rong",
+    "Md Rakibul Hasan"
+   ],
+   "institutions": [],
+   "abstract": "Classical linear precoders can degrade under imperfect channel state information (CSI) and high user loading. This letter proposes BeamTransformer, a channel-token Transformer precoder that represents each user's estimated channel as a token and applies multi-head self-attention to capture cross-user interference. A dedicated signal-to-noise ratio (SNR) token enables adaptation across downlink SNRs. BeamTransformer is first pretrained to imitate weighted minimum mean-square error (WMMSE), then fine-tuned to maximize sum-rate. For a geometry-based channel with $N_t=32$ antennas and $K=8$ users, it achieves $23.56$~bps/Hz at SNR $=20$~dB and pilot SNR $ρ_p=0$~dB, improving on WMMSE by $37\\%$. BeamTransformer also exhibits greater robustness to channel-estimation errors, outperforming the considered baselines at low pilot SNRs. These results indicate the potential of attention-based precoding under imperfect CSI. Code will be publicly available at \\href{https://github.com/Aditto03/Self-Attentive-Channel-Token-Precoding-for-Multiuser-Massive-MIMO-Downlink}{https://github.com/Aditto03/BeamTransformer}.",
+   "doi": null,
+   "arxiv_id": "2612.32938",
+   "first_date": "2026-12-20",
+   "updated_date": "2026-12-20",
+   "venue": null,
+   "status": "预印本",
+   "url": "https://arxiv.org/abs/2612.32938",
+   "pdf": "https://arxiv.org/pdf/2612.32938",
+   "keywords": [
+    "cs.IT",
+    "eess.SP"
+   ],
+   "sources": [
+    "https://arxiv.org/abs/2612.32938v1",
+    "https://github.com/Aditto03/Self-Attentive-Channel-Token-Precoding-for-Multiuser-Massive-MIMO-Downlink"
+   ],
+   "code": "https://github.com/Aditto03/Self-Attentive-Channel-Token-Precoding-for-Multiuser-Massive-MIMO-Downlink",
+   "dataset": null,
+   "weights": null,
+   "published_date": null,
+   "indexed_date": null,
+   "id": "27878e77127e9cac18",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "license": null,
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 MIMO Precoding 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 precoding"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 4,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 5,
+     "reason": "实验描述 False；比较表述 True；指标数值 False；提及 WEIGHTED MINIMUM MEAN-SQUARE ERROR、WMMSE"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 0,
+     "reason": "未取得期刊会议信息，本项证据不足"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 6,
+     "reason": "作者代码 True；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 4,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 46,
+   "grade": "C",
+   "tags": [
+    "MIMO Precoding"
+   ],
+   "methods": [
+    "Transformer",
+    "线性预编码"
+   ],
+   "baseline_mentions": [
+    "WEIGHTED MINIMUM MEAN-SQUARE ERROR",
+    "WMMSE"
+   ],
+   "relevance": 27,
+   "priority": "中",
+   "basis": "基于摘要分析",
+   "summary_zh": "该工作涉及precoding。题录或摘要提及的方法包括Transformer、线性预编码。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "arxiv:2612.32938",
+    "title:selfattentivechanneltokenprecodingformultiusermassivemimodownlink:aditto",
+    "title:selfattentivechanneltokenprecodingformultiusermassivemimodownlink:saha"
    ]
   },
   {
@@ -7088,6 +7707,120 @@
    ]
   },
   {
+   "title": "CATLoc: Cross-Array and Temporal Self-Attention for CSI-based Indoor Localization",
+   "authors": [
+    "Georgios Mystriotis",
+    "Rudranil Chattopadhyay",
+    "Luisa Schuhmacher",
+    "Rodney Martinez Alonso",
+    "Zhuangzhuang Cui",
+    "Sofie Pollin"
+   ],
+   "institutions": [],
+   "abstract": "Deep learning has made Channel State Information fingerprinting one of the most accurate approaches for indoor localization, yet remains prone to occasional large errors because a channel acquisition can be corrupted. We argue that these outliers can be suppressed by supplementing a snapshot with spatio-temporal context from distributed arrays. We propose CATLoc, a Transformer that generates per-array tokens, uses them to perform cross-array attention within each snapshot, followed by temporal attention. On a predefined trajectory in a ray-traced indoor environment, CATLoc reduces mean error by 48% relative to state-of-the-art Transformer-based Indoor Positioning System (TIPS) model, which only uses temporal context. An analysis on the impact of spatial context on top of TIPS, attributes 50% of this improvement to per-array tokenization and 34% to cross-array attention. Compared to single-snapshot CNN baseline with inference of 2.2 ms, CATLoc reduces maximum error by 66%, while maintaining inference times under 10 ms on CPU.",
+   "doi": null,
+   "arxiv_id": "2612.30723",
+   "first_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "venue": null,
+   "status": "预印本",
+   "url": "https://arxiv.org/abs/2612.30723",
+   "pdf": "https://arxiv.org/pdf/2612.30723",
+   "keywords": [
+    "eess.SP"
+   ],
+   "sources": [
+    "https://arxiv.org/abs/2612.30723v1"
+   ],
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "published_date": null,
+   "indexed_date": null,
+   "id": "3074490d9040e67f9a",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "title_zh": "CATLOC: 跨射线和时空自我意识促进基于CSI的室内本地化",
+   "translation": "离线机器翻译 · 原文待核对",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 AI for Wireless 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 transformer"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 11,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 5,
+     "reason": "实验描述 False；比较表述 True；指标数值 True；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 0,
+     "reason": "未取得期刊会议信息，本项证据不足"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 43,
+   "grade": "C",
+   "tags": [
+    "AI for Wireless"
+   ],
+   "methods": [
+    "Transformer",
+    "深度学习"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "基于摘要分析",
+   "summary_zh": "该工作涉及transformer。题录或摘要提及的方法包括Transformer、深度学习。具体结论请对照英文原文。",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "arxiv:2612.30723",
+    "title:catloccrossarrayandtemporalselfattentionforcsibasedindoorlocalization:chattopadhyay",
+    "title:catloccrossarrayandtemporalselfattentionforcsibasedindoorlocalization:mystriotis"
+   ]
+  },
+  {
    "title": "Vision-Wireless Fusion for Multi-User Localization: A Cross-Modal Transformer Approach",
    "authors": [
     "Can Zheng",
@@ -7530,6 +8263,122 @@
    ]
   },
   {
+   "title": "Coupling-Aware Hybrid Beamforming for Cross-Near-Far-Field Monostatic ISAC in XL-MIMO Systems",
+   "authors": [
+    "Shiyu Xi",
+    "Junling Li",
+    "Qianze Yang",
+    "Chen Huang",
+    "Rui Zhang",
+    "Cheng-Xiang Wang"
+   ],
+   "institutions": [
+    "Southeast University",
+    "Southeast University",
+    "Southeast University",
+    "Southeast University",
+    "National University of Singapore",
+    "Southeast University"
+   ],
+   "doi": "10.1109/tcomm.2026.3766427",
+   "abstract": "",
+   "venue": "IEEE Transactions on Communications",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-21",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1109/tcomm.2026.3766427",
+   "sources": [
+    "https://api.crossref.org/works/10.1109/tcomm.2026.3766427",
+    "https://doi.org/10.1109/tcomm.2026.3766427"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "3676bb3c4d2fbfe8c5",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 MIMO Precoding 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 hybrid beamforming"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 0,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 10,
+     "reason": "IEEE Transactions on Communications"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 37,
+   "grade": "C",
+   "tags": [
+    "MIMO Precoding"
+   ],
+   "methods": [],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及hybrid beamforming。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1109/tcomm.2026.3766427",
+    "title:couplingawarehybridbeamformingforcrossnearfarfieldmonostaticisacinxlmimosystems:li",
+    "title:couplingawarehybridbeamformingforcrossnearfarfieldmonostaticisacinxlmimosystems:xi"
+   ]
+  },
+  {
    "title": "FAS-Enabled RSMA with Tri-Hybrid Beamforming: An Energy-Efficiency Maximization Perspective",
    "authors": [
     "Hong-Bae Jeon",
@@ -7746,6 +8595,115 @@
     "arxiv:2606.11665",
     "title:quantizationlimitationsofleakagesuppressioninselfcalibratingmonostaticintegratedsensingandcommunicationmimosystems:adler",
     "title:quantizationlimitationsofleakagesuppressioninselfcalibratingmonostaticintegratedsensingandcommunicationmimosystems:gast"
+   ]
+  },
+  {
+   "title": "Multimodal Information-Based CSI Acquisition and Reconstruction in Hybrid Beamforming MIMO-OFDM Systems",
+   "authors": [
+    "Tan Song",
+    "Yanqing Xu",
+    "Chao Shen",
+    "Tsung-Hui Chang"
+   ],
+   "institutions": [],
+   "abstract": "This paper investigates full-band channel state information (CSI) reconstruction in massive multiple-input multiple-output (MIMO) systems employing orthogonal frequency-division multiplexing (OFDM) and hybrid beamforming (HBF). As uplink sounding reference signals (SRSs) are collected through sequential receive-beam sweeping and frequency hopping, the received pilot signals are spatially compressed, frequency-incomplete, and acquired at different time instants, making full-band CSI reconstruction challenging under channel aging. Existing methods fail to accurately reconstruct current full-band CSI from asynchronously acquired SRS observations. To address this problem, we develop methods for CSI acquisition and reconstruction that step by step exploit uplink SRS, downlink precoding matrix indicator (PMI) feedback, and channel knowledge map (CKM) statistics. First, an angle-delay-Doppler representation is established to reconstruct the full-band channel from SRS observations collected at different time instants, leading to a structured block-sparse recovery problem. To reduce the computational cost of the resulting recovery problem, we develop two sparse Bayesian learning algorithms that offer different tradeoffs between reconstruction accuracy and computational complexity. Second, PMI feedback is incorporated as side information to capture the channel's dominant spatial subspace, thereby enhancing reconstruction performance. Third, CKM-derived channel covariance is used to optimize the analog receive beamformers with a reduced number of beam sweeps. Simulation results show that Doppler-aware SRS reconstruction and PMI-assisted reconstruction improve CSI reconstruction accuracy, while CKM-aided analog receive-beam design enables fewer beam sweeps without sacrificing reconstruction accuracy under the considered settings.",
+   "doi": null,
+   "arxiv_id": "2612.33212",
+   "first_date": "2026-12-20",
+   "updated_date": "2026-12-20",
+   "venue": null,
+   "status": "预印本",
+   "url": "https://arxiv.org/abs/2612.33212",
+   "pdf": "https://arxiv.org/pdf/2612.33212",
+   "keywords": [
+    "eess.SP"
+   ],
+   "sources": [
+    "https://arxiv.org/abs/2612.33212v1"
+   ],
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "published_date": null,
+   "indexed_date": null,
+   "id": "3bc6bac14c3f6ed47c",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 CSI Feedback、MIMO Precoding 对应。",
+    "reading": "可用于检查反馈与预编码的联合目标。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 35,
+     "reason": "研究任务命中 channel state information (csi) reconstruction、hybrid beamforming"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 11,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 4,
+     "reason": "实验描述 True；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 0,
+     "reason": "未取得期刊会议信息，本项证据不足"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 50,
+   "grade": "C",
+   "tags": [
+    "CSI Feedback",
+    "MIMO Precoding"
+   ],
+   "methods": [],
+   "baseline_mentions": [],
+   "relevance": 35,
+   "priority": "待核实",
+   "basis": "基于摘要分析",
+   "summary_zh": "该工作涉及channel state information (csi) reconstruction、hybrid beamforming。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "arxiv:2612.33212",
+    "title:multimodalinformationbasedcsiacquisitionandreconstructioninhybridbeamformingmimoofdmsystems:song",
+    "title:multimodalinformationbasedcsiacquisitionandreconstructioninhybridbeamformingmimoofdmsystems:xu"
    ]
   },
   {
@@ -9549,6 +10507,122 @@
     "doi:10.1109/iccc70295.2026.11680456",
     "title:learningbasedsymbollevelprecodingforflexibletradeoffsinmimoisacsystems:cui",
     "title:learningbasedsymbollevelprecodingforflexibletradeoffsinmimoisacsystems:liu"
+   ]
+  },
+  {
+   "title": "Enhancing Generalization in Massive MIMO Channel Prediction: A Physics-Driven Zero-Shot Invariant Learning Approach",
+   "authors": [
+    "Shaoqian Song",
+    "Zheng Chang",
+    "Mingan Luan",
+    "Ilkka Pölönen",
+    "Kezhi Wang",
+    "Fengye Hu"
+   ],
+   "institutions": [
+    "University of Jyväskylä",
+    "University of Jyväskylä",
+    "Northeast Normal University",
+    "University of Jyväskylä",
+    "Brunel University of London",
+    "Jilin University"
+   ],
+   "doi": "10.1109/tcomm.2026.3765976",
+   "abstract": "",
+   "venue": "IEEE Transactions on Communications",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-21",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1109/tcomm.2026.3765976",
+   "sources": [
+    "https://api.crossref.org/works/10.1109/tcomm.2026.3765976",
+    "https://doi.org/10.1109/tcomm.2026.3765976"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "547c697e78eb051c0e",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 CSI Feedback 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 channel prediction"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 0,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 10,
+     "reason": "IEEE Transactions on Communications"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 37,
+   "grade": "C",
+   "tags": [
+    "CSI Feedback"
+   ],
+   "methods": [],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及channel prediction。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1109/tcomm.2026.3765976",
+    "title:enhancinggeneralizationinmassivemimochannelpredictionaphysicsdrivenzeroshotinvariantlearningapproach:chang",
+    "title:enhancinggeneralizationinmassivemimochannelpredictionaphysicsdrivenzeroshotinvariantlearningapproach:song"
    ]
   },
   {
@@ -11703,6 +12777,114 @@
    ]
   },
   {
+   "title": "Hybrid Beamforming Optimization for MIMO ISAC based on Prior Distribution Information",
+   "authors": [
+    "Yizhuo Wang",
+    "Shuowen Zhang"
+   ],
+   "institutions": [
+    "The Hong Kong Polytechnic University",
+    "The Hong Kong Polytechnic University"
+   ],
+   "doi": "10.1109/twc.2026.3767272",
+   "abstract": "",
+   "venue": "IEEE Transactions on Wireless Communications",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-24",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1109/twc.2026.3767272",
+   "sources": [
+    "https://api.crossref.org/works/10.1109/twc.2026.3767272",
+    "https://doi.org/10.1109/twc.2026.3767272"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "6bb4fdb3c65d931cff",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 MIMO Precoding 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 hybrid beamforming"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 0,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 10,
+     "reason": "IEEE Transactions on Wireless Communications"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 37,
+   "grade": "C",
+   "tags": [
+    "MIMO Precoding"
+   ],
+   "methods": [],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及hybrid beamforming。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1109/twc.2026.3767272",
+    "title:hybridbeamformingoptimizationformimoisacbasedonpriordistributioninformation:wang",
+    "title:hybridbeamformingoptimizationformimoisacbasedonpriordistributioninformation:zhang"
+   ]
+  },
+  {
    "title": "Antenna Coding and Digital Precoding for Limited Feedback MIMO Systems Using Pixel Antennas",
    "authors": [
     "Zhetong Li",
@@ -11917,6 +13099,115 @@
     "doi:10.1016/j.aeue.2026.156608",
     "title:symbolrotationenabledprecodingforpowerefficientmumimobackscatterrfidsystems:cao",
     "title:symbolrotationenabledprecodingforpowerefficientmumimobackscatterrfidsystems:deng"
+   ]
+  },
+  {
+   "title": "Stable ADMM for Symbol-Level Precoding in QAM Massive MIMO With Low-Resolution DACs",
+   "authors": [
+    "Guodong Xue",
+    "Hui Li",
+    "Hong Zhou"
+   ],
+   "institutions": [
+    "Northwestern Polytechnical University",
+    "Northwestern Polytechnical University"
+   ],
+   "doi": "10.1109/tvt.2026.3766993",
+   "abstract": "",
+   "venue": "IEEE Transactions on Vehicular Technology",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-23",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1109/tvt.2026.3766993",
+   "sources": [
+    "https://api.crossref.org/works/10.1109/tvt.2026.3766993",
+    "https://doi.org/10.1109/tvt.2026.3766993"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "72b659dfa566ed1be7",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 MIMO Precoding 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 precoding"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 0,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 10,
+     "reason": "IEEE Transactions on Vehicular Technology"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 37,
+   "grade": "C",
+   "tags": [
+    "MIMO Precoding"
+   ],
+   "methods": [],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及precoding。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1109/tvt.2026.3766993",
+    "title:stableadmmforsymbollevelprecodinginqammassivemimowithlowresolutiondacs:li",
+    "title:stableadmmforsymbollevelprecodinginqammassivemimowithlowresolutiondacs:xue"
    ]
   },
   {
@@ -12249,6 +13540,120 @@
     "arxiv:2606.06373",
     "title:latentwavejepapretrainingforwirelessfoundationmodels:aboulfotouh",
     "title:latentwavejepapretrainingforwirelessfoundationmodels:mohamed"
+   ]
+  },
+  {
+   "title": "Efficient Hybrid Precoding with Cooperative Relay Selection for Massive MIMO-Assisted FANETs",
+   "authors": [
+    "Salah Uddin",
+    "A. F. M. Shahen Shah",
+    "Muhammet Ali Karabulut",
+    "Haci Ilhan"
+   ],
+   "institutions": [
+    "Yildiz Technical University",
+    "Yildiz Technical University",
+    "National Defense University",
+    "Yildiz Technical University"
+   ],
+   "doi": "10.1109/tvt.2026.3765892",
+   "abstract": "",
+   "venue": "IEEE Transactions on Vehicular Technology",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-21",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1109/tvt.2026.3765892",
+   "sources": [
+    "https://api.crossref.org/works/10.1109/tvt.2026.3765892",
+    "https://doi.org/10.1109/tvt.2026.3765892"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "793942e6d07886549c",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 MIMO Precoding 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 precoding"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 4,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 10,
+     "reason": "IEEE Transactions on Vehicular Technology"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 41,
+   "grade": "C",
+   "tags": [
+    "MIMO Precoding"
+   ],
+   "methods": [
+    "混合预编码"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及precoding。题录或摘要提及的方法包括混合预编码。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1109/tvt.2026.3765892",
+    "title:efficienthybridprecodingwithcooperativerelayselectionformassivemimoassistedfanets:shah",
+    "title:efficienthybridprecodingwithcooperativerelayselectionformassivemimoassistedfanets:uddin"
    ]
   },
   {
@@ -12818,7 +14223,6 @@
    ],
    "institutions": [
     "Universiti Sains Malaysia, Malaysia",
-    "Universiti Sains Malaysia, Malaysia",
     "University of Baghdad, Iraq"
    ],
    "abstract": "This paper proposes a comprehensive framework for secure physical layer communications in cell-free millimeter-wave massive MIMO systems with practical hybrid beamforming hardware. Existing secure wireless architectures assume either fully-digital precoding with prohibitive hardware costs, where the number of radio frequency chains equals the number of transmit antennas, rendering systems expensive and power-hungry, or cellular topologies without distributed cooperation, making millimeter-wave cell-free security infeasible. We resolve this fundamental barrier through generalized eigenvalue decomposition based analog beamforming that explicitly maximizes user-to-eavesdropper channel power ratio in the radio frequency domain, eliminating dependence on excessive digital processing. With only $N_{\\mathrm{RF}} = K + 2$ RF chains, the hybrid architecture attains 95 to 99% of fully-digital security performance while reducing hardware by up to 90.6%. Across $K = 4$ to 12 users with $N_{\\mathrm{RF}} = K + 4$, hardware reduction ranges from 75 to 87.5%. Adaptive AN allocation is negligible ($\\leq 7$%) against independent eavesdroppers but essential (15--20%) against colluding MMSE-capable adversaries at medium-to-high SNR, suppressing eavesdropper rates by up to 50--70%. Optimized allocation achieves consistent improvement over fixed AN assignment. Three-bit phase shifters achieve 95--98% of infinite-resolution performance, and 8 to 12 millisecond execution time enables real-time operation. Simulations validate practical deployability for 5G-Advanced and 6G systems.",
@@ -13024,6 +14428,112 @@
    "identity_keys": [
     "doi:10.1016/j.phycom.2026.103495",
     "title:neuralandclassicalcsipredictionaccuracypredictioncostanddownlinkperformance:zhu"
+   ]
+  },
+  {
+   "title": "ARNet: Attention-Residual Model for Reducing CSI Feedback Overhead in Massive MIMO System",
+   "authors": [
+    "Motahareh Aghalari",
+    "Hossein Khaleghi Bizaki"
+   ],
+   "institutions": [],
+   "doi": "10.66224/jist.52265.14.56.297",
+   "abstract": "",
+   "venue": "Journal of Information Systems and Telecommunication (JIST)",
+   "first_date": "2026-12-16",
+   "published_date": "2026-12-16",
+   "indexed_date": "2026-12-21",
+   "status": "正式发表",
+   "url": "https://doi.org/10.66224/jist.52265.14.56.297",
+   "sources": [
+    "https://api.crossref.org/works/10.66224/jist.52265.14.56.297",
+    "https://doi.org/10.66224/jist.52265.14.56.297"
+   ],
+   "keywords": [],
+   "pdf": "http://jist.ir/en/Article/Download/52265",
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "82510d2e3b0d1a2280",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "title_zh": "ARNet: 减少大规模MIMO系统CSI反馈超载孔径雷达",
+   "translation": "离线机器翻译 · 原文待核对",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 CSI Feedback 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 csi feedback"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 0,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 5,
+     "reason": "Journal of Information Systems and Telecommunication (JIST)"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 32,
+   "grade": "C",
+   "tags": [
+    "CSI Feedback"
+   ],
+   "methods": [],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及csi feedback。具体结论请对照英文原文。",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.66224/jist.52265.14.56.297",
+    "title:arnetattentionresidualmodelforreducingcsifeedbackoverheadinmassivemimosystem:aghalari",
+    "title:arnetattentionresidualmodelforreducingcsifeedbackoverheadinmassivemimosystem:bizaki"
    ]
   },
   {
@@ -14598,7 +16108,6 @@
     "Ashok M. Kanthe"
    ],
    "institutions": [
-    "Fcrc Fr. Conceicao Rodrigues College of Engineering",
     "Fcrc Fr. Conceicao Rodrigues College of Engineering"
    ],
    "doi": "10.1109/idicaihei70421.2026.11820405",
@@ -14927,6 +16436,115 @@
     "doi:10.1109/tmc.2026.3758702",
     "title:csidiffacontextualgenerativefoundationmodelforwirelesschannelprediction:huang",
     "title:csidiffacontextualgenerativefoundationmodelforwirelesschannelprediction:liu"
+   ]
+  },
+  {
+   "title": "Deep learning-enabled THz MIMO microstrip antenna multi-band for next generation wireless communications",
+   "authors": [
+    "Mohammad Hossein Ashouri",
+    "Pejman Rezaei",
+    "Ali Shahzadi"
+   ],
+   "institutions": [],
+   "doi": "10.1016/j.ijleo.2026.173019",
+   "abstract": "",
+   "venue": "Optik",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-22",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1016/j.ijleo.2026.173019",
+   "sources": [
+    "https://api.crossref.org/works/10.1016/j.ijleo.2026.173019",
+    "https://doi.org/10.1016/j.ijleo.2026.173019"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "945fc31d0e3f2f644d",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "title_zh": "用于下一代无线通信的深学习功能THz MIMO微晶天线多波段",
+   "translation": "离线机器翻译 · 原文待核对",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 AI for Wireless 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 deep learning"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 4,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 5,
+     "reason": "Optik"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 36,
+   "grade": "C",
+   "tags": [
+    "AI for Wireless"
+   ],
+   "methods": [
+    "深度学习"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及deep learning。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1016/j.ijleo.2026.173019",
+    "title:deeplearningenabledthzmimomicrostripantennamultibandfornextgenerationwirelesscommunications:ashouri",
+    "title:deeplearningenabledthzmimomicrostripantennamultibandfornextgenerationwirelesscommunications:rezaei"
    ]
   },
   {
@@ -15371,6 +16989,115 @@
    ]
   },
   {
+   "title": "Power-efficient symbol-level precoding for IRS-assisted space-time line coded multiuser MIMO systems",
+   "authors": [
+    "Sumin Han",
+    "Jingon Joung",
+    "Seongwook Lee",
+    "Guan Gui",
+    "Jihoon Choi"
+   ],
+   "institutions": [],
+   "doi": "10.1016/j.aeue.2026.156828",
+   "abstract": "",
+   "venue": "AEU - International Journal of Electronics and Communications",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-24",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1016/j.aeue.2026.156828",
+   "sources": [
+    "https://api.crossref.org/works/10.1016/j.aeue.2026.156828",
+    "https://doi.org/10.1016/j.aeue.2026.156828"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "9923b260817d55bdb3",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "title_zh": "IRS辅助空间时间线编码多用户多用途MIMO系统电效高的符号级预编码",
+   "translation": "离线机器翻译 · 原文待核对",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 MIMO Precoding 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 precoding"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 0,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 5,
+     "reason": "AEU - International Journal of Electronics and Communications"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 32,
+   "grade": "C",
+   "tags": [
+    "MIMO Precoding"
+   ],
+   "methods": [],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及precoding。具体结论请对照英文原文。",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1016/j.aeue.2026.156828",
+    "title:powerefficientsymbollevelprecodingforirsassistedspacetimelinecodedmultiusermimosystems:han",
+    "title:powerefficientsymbollevelprecodingforirsassistedspacetimelinecodedmultiusermimosystems:joung"
+   ]
+  },
+  {
    "title": "Design of an Energy-Efficient Hybrid Neural Network for Beamspace Channel Estimation in 5G Massive MIMO with Metallic Lens Antennas",
    "authors": [
     "Lei Chang"
@@ -15477,6 +17204,122 @@
    "identity_keys": [
     "doi:10.2139/ssrn.7439098",
     "title:designofanenergyefficienthybridneuralnetworkforbeamspacechannelestimationin5gmassivemimowithmetalliclensantennas:chang"
+   ]
+  },
+  {
+   "title": "Robust Neural Network Channel Estimation for High-Mobility MIMO Links",
+   "authors": [
+    "Ana Flávia dos Reis",
+    "Pedro M. R. Pereira",
+    "Felipe A. P. de Figueiredo",
+    "Glauber Brante",
+    "Rausley A. A. de Souza"
+   ],
+   "institutions": [
+    "National Institute of Telecommunications - Inatel",
+    "National Institute of Telecommunications - Inatel",
+    "National Institute of Telecommunications - Inatel",
+    "Universidade Tecnológica Federal do Paraná - UTFPR",
+    "National Institute of Telecommunications - Inatel"
+   ],
+   "doi": "10.1109/latincom71936.2026.11835806",
+   "abstract": "",
+   "venue": "2026 IEEE Latin-American Conference on Communications (LATINCOM)",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-22",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1109/latincom71936.2026.11835806",
+   "sources": [
+    "https://api.crossref.org/works/10.1109/latincom71936.2026.11835806",
+    "https://doi.org/10.1109/latincom71936.2026.11835806"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "9983a5bb38b2641dd4",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 AI for Wireless 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 neural network"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 4,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 5,
+     "reason": "2026 IEEE Latin-American Conference on Communications (LATINCOM)"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 36,
+   "grade": "C",
+   "tags": [
+    "AI for Wireless"
+   ],
+   "methods": [
+    "深度学习"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及neural network。题录或摘要提及的方法包括深度学习。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1109/latincom71936.2026.11835806",
+    "title:robustneuralnetworkchannelestimationforhighmobilitymimolinks:pereira",
+    "title:robustneuralnetworkchannelestimationforhighmobilitymimolinks:reis"
    ]
   },
   {
@@ -15720,8 +17563,6 @@
     "Ryo Yamamoto"
    ],
    "institutions": [
-    "The University of Electro-Communications",
-    "The University of Electro-Communications",
     "The University of Electro-Communications"
    ],
    "doi": "10.1109/meet71461.2026.11824266",
@@ -16836,6 +18677,116 @@
    ]
   },
   {
+   "title": "Privacy-Preserving Federated Deep Learning Framework with Differential Privacy and Adaptive Threat Intelligence for Intrusion Detection in Wireless Sensor Networks",
+   "authors": [
+    "Dr. Vijayesvaran Arumugam",
+    "Zakaria Zukarnain",
+    "Mohd Roslan Ismail",
+    "Maran Narayanan"
+   ],
+   "institutions": [],
+   "doi": "10.58346/jowua.2026.i4.308",
+   "abstract": "Modern Wireless Sensor Networks (WSNs) are becoming more vulnerable to advanced cyber-attacks; however, centralized techniques for intrusions are associated with major challenges with respect to privacy, communications, and scalability. This work presents a novel Privacy-Preserving Federated Deep Learning Model with Differential Privacy and Adaptive Threat Intelligence (PP-FDL-DP-ATI) approach for securing WSNs from any possible attacks. The proposed method makes it possible for multiple WSN clients to train the deep learning intrusion detection system without exposing their network traffic. A 1D-CNN-BiLSTM architecture is used to extract features of traffic, and differential privacy provides data security by means of gradient clipping and noise addition. An adaptive threat intelligence system evaluates abnormal traffic behavior, client reliability, and updates to the models. Unlike threat weights that remain constant, the proposed approach is capable of dynamically altering the weights assigned to indicators depending on their historic reliability. The framework was tested based on the TON_IoT data set in case of non-IID federated data distribution and various degrees of privacy. From the experiments, the following performance was obtained for the PP-FDL-DP-ATI model: 84.32% accuracy, 83.80% precision, 84.10% recall, and 83.95% F1-score with the false-positive rate equal to 6.85%. In cases of extreme non-IID situations, the F1 score reached 80.55%.",
+   "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+   "first_date": "2026-12-30",
+   "published_date": "2026-12-30",
+   "indexed_date": "2026-12-12",
+   "status": "正式发表",
+   "url": "https://doi.org/10.58346/jowua.2026.i4.308",
+   "sources": [
+    "https://api.crossref.org/works/10.58346/jowua.2026.i4.308",
+    "https://doi.org/10.58346/jowua.2026.i4.308"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "ad689d2cb2a793acc2",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "title_zh": "具有不同隐私和适应性威胁情报以用于无线传感器网络入侵探测的隐私保护联邦深层学习框架",
+   "translation": "离线机器翻译 · 原文待核对",
+   "summary_zh": "现代无线传感器网络(WSN)越来越容易受到先进的网络攻击;然而,中央入侵技术与隐私、通信和可扩缩性等重大挑战相关。这项工作提出了一个新的 \" 保护隐私联邦深层学习模式 \" ,其中采用了不同隐私和适应性威胁情报(PP-FDL-DP-ATI)方法,确保无生命威胁者免遭任何可能的攻击。在非国际开发公司极端情况下,F1得分达到80.55%。",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 AI for Wireless 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 deep learning"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 11,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 6,
+     "reason": "实验描述 True；比较表述 False；指标数值 True；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 5,
+     "reason": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 49,
+   "grade": "C",
+   "tags": [
+    "AI for Wireless"
+   ],
+   "methods": [
+    "深度学习"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "基于摘要分析",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.58346/jowua.2026.i4.308",
+    "title:privacypreservingfederateddeeplearningframeworkwithdifferentialprivacyandadaptivethreatintelligenceforintrusiondetectioninwirelesssensornetworks:arumugam",
+    "title:privacypreservingfederateddeeplearningframeworkwithdifferentialprivacyandadaptivethreatintelligenceforintrusiondetectioninwirelesssensornetworks:zukarnain"
+   ]
+  },
+  {
    "title": "One-Step Generative CSI Prediction",
    "authors": [
     "Mehdi Sattari",
@@ -17426,7 +19377,7 @@
    "indexed_date": null,
    "id": "bdf6ffcbd54fa5a96e",
    "added_at": "2026-12-18T14:08:06.136888+08:00",
-   "summary_zh": "在多静态综合遥感和通信(ISAC)中,感应处理器可能知道通信波形的实现,只有其传输共变,或两者都不清楚。对于已知出入点(AP)特定探测信号,我们认为已知波形(KW)、已知差(KC)和未知差(UC)条件。数字结果,加上基于概率的估计,量化了由于更多的通信波形知识而实现的位置和速度估计的增益,审查了这些增益对通信速率要求的依赖,并评价了相关的接收方信号管理间接费用。",
+   "summary_zh": "在多静态综合遥感和通信(ISAC)中,感应处理器可能知道通信波形的实现情况,只知道其传输的共差,或者不知道。对于已知出入点(AP)特定探测信号,我们认为已知波形(KW)、已知差(KC)和未知差(UC)条件。数字结果,加上基于可能性的估计,量化了由于更多通信波形知识而实现的位置和速度估计的增益,审查了它们对通信速率要求的依赖性,并评价了相关的接收方信号管理间接费用。",
    "analysis": {
     "problem": "待核实（未核对原文）",
     "innovation": "待核实（未核对原文）",
@@ -18515,9 +20466,7 @@
    ],
    "institutions": [
     "KTH Royal Institute of Technology",
-    "Nokia Standards",
-    "KTH Royal Institute of Technology",
-    "KTH Royal Institute of Technology"
+    "Nokia Standards"
    ],
    "doi": "10.1109/twc.2026.3764142",
    "abstract": "",
@@ -18615,6 +20564,117 @@
     "doi:10.1109/twc.2026.3764142",
     "title:quantizedprecodingformaximizingsumrateinmumimosystemswithconstrainedfronthaul:khorsandmanesh",
     "title:quantizedprecodingformaximizingsumrateinmumimosystemswithconstrainedfronthaul:kosasih"
+   ]
+  },
+  {
+   "title": "Deep CSI Feedback for FDD Massive MIMO Systems: A Curvelet Learning Approach",
+   "authors": [
+    "Mengli Tao",
+    "Jiancun Fan",
+    "Huiqiang Xie",
+    "Kai Xie",
+    "Xiaolin Zhao"
+   ],
+   "institutions": [],
+   "abstract": "Downlink channel state information (CSI) feedback plays a key role in frequency division duplex (FDD) massive multiple-input multiple-output (mMIMO) systems. The growth of antennas in ultra-massive MIMO increases the difficulty and overhead of CSI feedback, which poses significant challenges for conventional downlink CSI feedback mechanisms. To address the limitations of existing CSI feedback approaches, this paper proposes a novel curvelet learning based framework termed SwinCANet, comprising a frequency-domain information processing module and a denoising module. The frequency-domain information processing module employs curvelet transform to decompose CSI into low-frequency and high-frequency components. Subsequently, Swin Transformer and channel-wise attention block are utilized for extracting the low-frequency and high-frequency representations, respectively, thereby enhancing reconstruction quality. Notably, an additional Swin Transformer facilitates the fusion of multi-scale frequency components, enhancing capabilities across different angular resolutions and spatial directions. Furthermore, we develop a variant (De-SwinCANet), which employs a Sigmoid threshold function to effectively suppress noise coefficients, thereby mitigating various channel impairments and nonlinear distortions. Numerical simulation results demonstrate that the proposed methodology achieves superior performance compared to existing benchmarks while maintaining robust performance under challenging propagation conditions.",
+   "doi": null,
+   "arxiv_id": "2606.17737",
+   "first_date": "2026-06-16",
+   "updated_date": "2026-12-21",
+   "venue": null,
+   "status": "预印本",
+   "url": "https://arxiv.org/abs/2606.17737",
+   "pdf": "https://arxiv.org/pdf/2606.17737",
+   "keywords": [
+    "eess.SP"
+   ],
+   "sources": [
+    "https://arxiv.org/abs/2606.17737v2"
+   ],
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "published_date": null,
+   "indexed_date": null,
+   "id": "c6b309fb78f56389bd",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 CSI Feedback 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 csi feedback"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 11,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 7,
+     "reason": "实验描述 True；比较表述 True；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 0,
+     "reason": "未取得期刊会议信息，本项证据不足"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 45,
+   "grade": "C",
+   "tags": [
+    "CSI Feedback"
+   ],
+   "methods": [
+    "Transformer"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "基于摘要分析",
+   "summary_zh": "该工作涉及csi feedback。题录或摘要提及的方法包括Transformer。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "arxiv:2606.17737",
+    "title:deepcsifeedbackforfddmassivemimosystemsacurveletlearningapproach:fan",
+    "title:deepcsifeedbackforfddmassivemimosystemsacurveletlearningapproach:tao"
    ]
   },
   {
@@ -20208,7 +22268,6 @@
    ],
    "institutions": [
     "National Institute of Technology Kagawa College",
-    "National Institute of Technology Kagawa College",
     "University of Science and Technology, Beijing",
     "Nara Institute of Science and Technology"
    ],
@@ -20767,8 +22826,6 @@
     "Hong-Yunn Chen"
    ],
    "institutions": [
-    "National Pingtung University Pingtung",
-    "National Pingtung University Pingtung",
     "National Pingtung University Pingtung"
    ],
    "doi": "10.1109/gcce70022.2026.11819334",
@@ -22016,21 +24073,28 @@
     "Chan-Byoung Chae",
     "Lajos Hanzo"
    ],
-   "institutions": [],
+   "institutions": [
+    "University College London",
+    "Aalto University",
+    "Yonsei University",
+    "University of Southampton"
+   ],
    "abstract": "Enormous fluid antenna systems (E-FAS), the system concept that utilizes position reconfigurability in the large scale, have emerged as a new architectural paradigm where intelligent surfaces are repurposed from passive smart reflectors into multi-functional electromagnetic (EM) interfaces that can route guided surface waves over walls, ceilings, and building facades, as well as emit space waves to target receivers. This expanded functionality introduces a new mode of signal propagation, enabling new forms of wireless communication. In this paper, we provide an analytical performance characterization of an E-FAS-enabled wireless link. We first develop a physics-consistent end-to-end channel model that couples a surface-impedance wave formulation with small-scale fading on both the base station (BS)-surface and launcher-user segments. We illustrate that the resulting effective BS-user channel remains circularly symmetric complex Gaussian, with an enhanced average power that explicitly captures surface-wave attenuation and junction losses. For single-user cases with linear precoding, we derive the outage probability and ergodic capacity in closed forms, together with high signal-to-noise ratio (SNR) asymptotics that quantify the gain of E-FAS over purely space-wave propagation. For the multiuser case with zero-forcing (ZF) precoding, we derive the distribution of the signal-to-interference-plus-noise ratio (SINR) and obtain tractable approximations for the ergodic sum-rate, explicitly revealing how the E-FAS macro-gain interacts with the BS spatial degrees of freedom (DoF). In summary, our analysis shows that E-FAS preserves the diversity order dictated by small-scale fading while improving the coding gain enabled by cylindrical surface-wave propagation.",
-   "doi": null,
+   "doi": "10.1109/twc.2026.3766800",
    "arxiv_id": "2602.11099",
    "first_date": "2026-02-11",
    "updated_date": "2026-09-25",
-   "venue": null,
-   "status": "预印本",
+   "venue": "IEEE Transactions on Wireless Communications",
+   "status": "正式发表",
    "url": "https://arxiv.org/abs/2602.11099",
    "pdf": "https://arxiv.org/pdf/2602.11099",
    "keywords": [
     "cs.IT"
    ],
    "sources": [
-    "https://arxiv.org/abs/2602.11099v2"
+    "https://arxiv.org/abs/2602.11099v2",
+    "https://api.crossref.org/works/10.1109/twc.2026.3766800",
+    "https://doi.org/10.1109/twc.2026.3766800"
    ],
    "title_zh": "面向多用户 MIMO 的超大规模流体天线系统：信道建模与分析",
    "summary_zh": "作者将表面阻抗传播模型和小尺度衰落结合，研究表面波衰减与连接损耗如何影响等效信道功率、容量和中断概率。",
@@ -22039,7 +24103,7 @@
    "dataset": null,
    "weights": null,
    "published_date": null,
-   "indexed_date": null,
+   "indexed_date": "2026-12-22",
    "id": "e96692a805d586c437",
    "added_at": "2026-12-10T18:29:26.921027+08:00",
    "analysis": {
@@ -22078,8 +24142,8 @@
     {
      "name": "期刊会议",
      "max": 10,
-     "value": 0,
-     "reason": "未取得期刊会议信息，本项证据不足"
+     "value": 10,
+     "reason": "IEEE Transactions on Wireless Communications"
     },
     {
      "name": "代码与数据",
@@ -22094,7 +24158,7 @@
      "reason": "依据可访问研究材料与已记录的运行环境"
     }
    ],
-   "score": 40,
+   "score": 50,
    "grade": "C",
    "tags": [
     "MIMO Precoding"
@@ -22118,6 +24182,7 @@
    },
    "identity_keys": [
     "arxiv:2602.11099",
+    "doi:10.1109/twc.2026.3766800",
     "title:enormousfluidantennasystemsefasformultiusermimochannelmodelingandanalysis:ghadi",
     "title:enormousfluidantennasystemsefasformultiusermimochannelmodelingandanalysis:wong"
    ]
@@ -22228,6 +24293,123 @@
    "identity_keys": [
     "arxiv:2609.29150",
     "title:aparticleswarmassistedgradientmetalearningalgorithmforjointtransmitprecodingandstarriscoefficientoptimization:zhou"
+   ]
+  },
+  {
+   "title": "Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment",
+   "authors": [
+    "Seung-Woo Ko",
+    "Chang-Jun Yun",
+    "Jae-Min Hwang",
+    "Yunmo Yang",
+    "Jihong Park",
+    "Younggun Cho",
+    "Inwook Shim"
+   ],
+   "institutions": [],
+   "abstract": "Spatial alignment (SA) establishes robots' relative positions and orientations across independently maintained local coordinate frames, providing a consistent spatial understanding for multi-robot cooperation. This article examines SA from a communications perspective, emphasizing the joint coordination of communication and computation. We first introduce key SA operations through a three-robot field experiment using LiDAR-based simultaneous localization and mapping over 5G sidelink communications. This experiment illustrates direct and indirect SA and how established spatial relationships enable robots to selectively request observations of previously unobserved regions. Building on these findings, we propose an AI-RAN coordination framework for scalable SA. The framework jointly exploits Transformer-predicted SA likelihoods and the current SA graph to avoid unnecessary feature point cloud uploads and geometric verification. Integrated wireless-robotic simulations using Isaac Sim and Sionna RT demonstrate that, with 21 robots, the proposed framework reduces mean end-to-end SA latency by 81% and 68% compared with full feature point cloud uploading and likelihood-aware coordination, respectively, while maintaining comparable alignment accuracy. Finally, we discuss practical AI-RAN implementation and promising research directions toward massive-scale SA.",
+   "doi": null,
+   "arxiv_id": "2612.39240",
+   "first_date": "2026-12-23",
+   "updated_date": "2026-12-23",
+   "venue": null,
+   "status": "预印本",
+   "url": "https://arxiv.org/abs/2612.39240",
+   "pdf": "https://arxiv.org/pdf/2612.39240",
+   "keywords": [
+    "eess.SP",
+    "cs.IT",
+    "cs.NI",
+    "cs.RO"
+   ],
+   "sources": [
+    "https://arxiv.org/abs/2612.39240v1"
+   ],
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "published_date": null,
+   "indexed_date": null,
+   "id": "ea23383decad88b506",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "title_zh": "对齐合作:AI-RAN多机器人空间协调协调局",
+   "translation": "离线机器翻译 · 原文待核对",
+   "summary_zh": "空间协调(SA)在独立维持的地方协调框架之间建立机器人的相对位置和方向,为多机器人合作提供一致的空间理解。基于这些调查结果,我们提议建立一个AI-RAN协调框架,用于可扩展的SA。最后,我们讨论了实施AI-RAN的切实做法,以及面向大规模SA的有希望的研究方向。",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 AI for Wireless 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 ai-ran"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 11,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 9,
+     "reason": "实验描述 True；比较表述 True；指标数值 True；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 0,
+     "reason": "未取得期刊会议信息，本项证据不足"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 47,
+   "grade": "C",
+   "tags": [
+    "AI for Wireless"
+   ],
+   "methods": [
+    "Transformer"
+   ],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "基于摘要分析",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "arxiv:2612.39240",
+    "title:aligntocooperateairancoordinationformultirobotspatialalignment:ko",
+    "title:aligntocooperateairancoordinationformultirobotspatialalignment:yun"
    ]
   },
   {
@@ -23459,6 +25641,123 @@
    ]
   },
   {
+   "title": "Closed-Loop Deep Learning Framework for Channel Estimation, Tracking and Hybrid Precoding in 6G Massive MIMO-OFDM Systems",
+   "authors": [
+    "Sajjan Singh",
+    "Sai Kiran Oruganti"
+   ],
+   "institutions": [
+    "Lincoln University College",
+    "Lincoln University College"
+   ],
+   "doi": "10.21203/rs.3.rs-12087925/v1",
+   "abstract": "Abstract Accurate channel state information is the bottleneck of sixth-generation (6G) massive multiple-input multiple-output orthogonal frequency-division multiplexing (MIMO-OFDM) systems: pilot overhead grows with the number of antennas, classical estimators are noise-limited or computationally heavy, and millimetre-wave channels change within a few milliseconds under mobility. This paper proposes a closed-loop deep learning framework that couples sparse Bayesian learning (SBL) pre-processing, a convolutional channel estimator, a recurrent Kalman-fused tracker, an attention-based hybrid precoder, a learned detector and a reinforcement-learning (RL) controller that adapts the precoder from live performance metrics. The framework is evaluated by simulation on a 28 GHz clustered Saleh–Valenzuela channel with a 64-antenna base station, four radio-frequency chains and 400 MHz bandwidth, against least-squares (LS), minimum mean-square-error (MMSE), orthogonal matching pursuit (OMP) and SBL-hybrid baselines. At 10 dB signal-to-noise ratio (SNR) the proposed estimator lowers the bit error rate (BER) from 8.3% (LS) to 0.286%, a 29-fold reduction, and the normalised mean-square error (NMSE) from 0.800 to 0.012, a gain of 18.2 dB. Its NMSE with 5% pilot overhead is lower than that of every baseline at 50% overhead. The AI-hybrid precoder reaches a sum throughput plateau of 26.4 Gbps, 61% above classical hybrid precoding and 3.6 times that of zero-forcing, and the Shannon-capacity analysis gives about 56 Gbps at 30 dB, 30% above conventional massive MIMO. Fusing a deep network with a Kalman filter reduces the tracking MSE at 60 km/h by 9.7%. Limitations of the single-run simulation evidence are discussed together with the validation planned next.",
+   "venue": null,
+   "first_date": "2026-12-24",
+   "published_date": null,
+   "indexed_date": "2026-12-24",
+   "status": "预印本",
+   "url": "https://doi.org/10.21203/rs.3.rs-12087925/v1",
+   "sources": [
+    "https://api.crossref.org/works/10.21203/rs.3.rs-12087925/v1",
+    "https://doi.org/10.21203/rs.3.rs-12087925/v1"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "f5d12382f8929c22ee",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "title_zh": "6G 大规模MIMO-OFDM系统频道估计、跟踪和混合预编码的闭闭路深学习框架",
+   "translation": "离线机器翻译 · 原文待核对",
+   "summary_zh": "抽象准确的CSI是第六代(6G)大规模多输入多输出多输出正方位频率分解系统(MIMO-OFDM)的瓶颈:试验顶部随着天线数量的增加而增长,古典估计器有噪音限制或计算过重,毫米波频道在流动的几毫秒内发生变化。本文提出一个封闭循环深层学习框架,让少见的贝耶斯人学习预处理、一个革命频道寄存者、一个经常使用的卡尔曼跟踪器、一个关注型混合编码前导、一个有学识的探测器和一个强化学习控制器(RL),使预编码器与实战性能指标相适应。将讨论单运行模拟证据的局限性,并计划进行下一个验证。",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 MIMO Precoding、AI for Wireless 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 35,
+     "reason": "研究任务命中 precoding、deep learning"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 11,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 11,
+     "reason": "实验描述 True；比较表述 True；指标数值 True；提及 MMSE、OMP、ZERO-FORCING"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 0,
+     "reason": "未取得期刊会议信息，本项证据不足"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 57,
+   "grade": "C",
+   "tags": [
+    "MIMO Precoding",
+    "AI for Wireless"
+   ],
+   "methods": [
+    "深度学习",
+    "混合预编码"
+   ],
+   "baseline_mentions": [
+    "MMSE",
+    "OMP",
+    "ZERO-FORCING"
+   ],
+   "relevance": 35,
+   "priority": "待核实",
+   "basis": "基于摘要分析",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.21203/rs.3.rs-12087925/v1",
+    "title:closedloopdeeplearningframeworkforchannelestimationtrackingandhybridprecodingin6gmassivemimoofdmsystems:oruganti",
+    "title:closedloopdeeplearningframeworkforchannelestimationtrackingandhybridprecodingin6gmassivemimoofdmsystems:singh"
+   ]
+  },
+  {
    "title": "Fire and Forget OFDM Pilots: Transformer-Based Dynamic Wireless Channel Tracking for 5G NR",
    "authors": [
     "Vignesh Natarajkumar",
@@ -23803,6 +26102,116 @@
    ]
   },
   {
+   "title": "Condition-Number-Constrained MMSE Precoding for Multi-User Multi-Carrier MIMO Systems",
+   "authors": [
+    "Zhuo Cao",
+    "Jianyong Sun",
+    "Zongben Xu"
+   ],
+   "institutions": [
+    "Xi'an Jiaotong University",
+    "Xi'an Jiaotong University",
+    "Xi'an Jiaotong University"
+   ],
+   "doi": "10.1109/tvt.2026.3765998",
+   "abstract": "",
+   "venue": "IEEE Transactions on Vehicular Technology",
+   "first_date": null,
+   "published_date": null,
+   "indexed_date": "2026-12-21",
+   "status": "正式发表",
+   "url": "https://doi.org/10.1109/tvt.2026.3765998",
+   "sources": [
+    "https://api.crossref.org/works/10.1109/tvt.2026.3765998",
+    "https://doi.org/10.1109/tvt.2026.3765998"
+   ],
+   "keywords": [],
+   "pdf": null,
+   "code": null,
+   "dataset": null,
+   "weights": null,
+   "arxiv_id": null,
+   "updated_date": null,
+   "id": "fa528f0b010dd0815b",
+   "added_at": "2026-12-25T15:18:48.191558+08:00",
+   "analysis": {
+    "problem": "待核实（未核对原文）",
+    "innovation": "待核实（未核对原文）",
+    "method": "待核实（未核对原文）",
+    "io": "待核实（未核对原文）",
+    "experiments": "待核实（未核对原文）",
+    "baselines": "待核实（未核对原文）",
+    "results": "待核实（未核对原文）",
+    "complexity": "待核实（未核对原文）",
+    "limitations": "待核实（未核对原文）",
+    "connection": "与跟踪方向 MIMO Precoding 对应。",
+    "reading": "可用于检查本文的系统假设与实验基线。",
+    "reproduction": "先核对信道模型、CSI 假设、天线配置和指标定义，再运行最小对比实验。"
+   },
+   "scores": [
+    {
+     "name": "方向相关性",
+     "max": 35,
+     "value": 27,
+     "reason": "研究任务命中 precoding"
+    },
+    {
+     "name": "方法创新性",
+     "max": 20,
+     "value": 0,
+     "reason": "作者贡献表述、方法类别与联合设计线索；原创性仍需对照相关工作"
+    },
+    {
+     "name": "实验证据",
+     "max": 15,
+     "value": 0,
+     "reason": "实验描述 False；比较表述 False；指标数值 False；提及 无具名对照"
+    },
+    {
+     "name": "期刊会议",
+     "max": 10,
+     "value": 10,
+     "reason": "IEEE Transactions on Vehicular Technology"
+    },
+    {
+     "name": "代码与数据",
+     "max": 10,
+     "value": 0,
+     "reason": "作者代码 False；数据 False；权重 False"
+    },
+    {
+     "name": "复现可行性",
+     "max": 10,
+     "value": 0,
+     "reason": "依据可访问研究材料与已记录的运行环境"
+    }
+   ],
+   "score": 37,
+   "grade": "C",
+   "tags": [
+    "MIMO Precoding"
+   ],
+   "methods": [],
+   "baseline_mentions": [],
+   "relevance": 27,
+   "priority": "待核实",
+   "basis": "仅题录，缺少摘要",
+   "summary_zh": "该工作涉及precoding。具体结论请对照英文原文。",
+   "title_zh": "中文译名待核实",
+   "repro": {
+    "environment": "待核实",
+    "framework": "待核实",
+    "hardware": "待核实",
+    "difficulty": "待核实",
+    "apple": "待核实"
+   },
+   "identity_keys": [
+    "doi:10.1109/tvt.2026.3765998",
+    "title:conditionnumberconstrainedmmseprecodingformultiusermulticarriermimosystems:cao",
+    "title:conditionnumberconstrainedmmseprecodingformultiusermulticarriermimosystems:sun"
+   ]
+  },
+  {
    "title": "Digital Twin Enhanced Channel Twin for AI-Native CSI Inference: Generalizability and Scalability",
    "authors": [
     "Majumder Haider",
@@ -24143,8 +26552,8 @@
    ]
   }
  ],
- "last_update": "2026-12-18T14:08:06.136888+08:00",
- "last_scan": "2026-12-18T14:08:06.136888+08:00",
+ "last_update": "2026-12-25T15:18:48.191558+08:00",
+ "last_scan": "2026-12-25T15:18:48.191558+08:00",
  "withdrawn": [
   {
    "record": {
